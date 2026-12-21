@@ -54,6 +54,51 @@ export async function logInboundCall(input: CallLogInput): Promise<boolean> {
   }
 }
 
+export async function claimCallAlert(callSid: string, parentCallSid = ""): Promise<"claimed" | "duplicate" | "unavailable"> {
+  if (!databaseConfigured()) return "unavailable";
+  const sid = callSid || parentCallSid;
+  if (!sid) return "unavailable";
+  const parent = parentCallSid && parentCallSid !== sid ? parentCallSid : "";
+  try {
+    const claimed = await sql<{ call_sid: string }>(
+      `update calls
+         set alerted_at = now(), updated_at = now()
+       where alerted_at is null
+         and (call_sid = $1 or ($2 <> '' and call_sid = $2))
+       returning call_sid`,
+      [sid, parent],
+    );
+    if (claimed.length > 0) return "claimed";
+    const existing = await sql<{ call_sid: string }>(
+      `select call_sid from calls
+        where call_sid = $1 or ($2 <> '' and call_sid = $2)
+        limit 1`,
+      [sid, parent],
+    );
+    return existing.length > 0 ? "duplicate" : "unavailable";
+  } catch (error) {
+    console.error("call alert claim failed", error);
+    return "unavailable";
+  }
+}
+
+export async function releaseCallAlert(callSid: string, parentCallSid = ""): Promise<void> {
+  if (!databaseConfigured()) return;
+  const sid = callSid || parentCallSid;
+  if (!sid) return;
+  const parent = parentCallSid && parentCallSid !== sid ? parentCallSid : "";
+  try {
+    await sql(
+      `update calls
+         set alerted_at = null, updated_at = now()
+       where call_sid = $1 or ($2 <> '' and call_sid = $2)`,
+      [sid, parent],
+    );
+  } catch (error) {
+    console.error("call alert release failed", error);
+  }
+}
+
 export async function updateCallLog(input: CallUpdateInput): Promise<boolean> {
   if (!databaseConfigured()) return false;
   const callSid = input.callSid || input.parentCallSid || "";

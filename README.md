@@ -49,13 +49,17 @@ Point the Twilio number Voice URL to:
 https://taylorcranerentals.com/api/twilio/voice
 ```
 
-The voice route dials `LEAD_FORWARD_PHONE`, plays a whisper to the person who answers, records the bridged call, and posts recording and status callbacks to:
+The voice route dials `LEAD_FORWARD_PHONE` for 18 seconds with no greeting to the caller. It plays a whisper only to the person who answers, records the bridged call, and posts callbacks to:
 
 - `POST /api/twilio/whisper`
 - `POST /api/twilio/recording`
 - `POST /api/twilio/status`
 
-`POST /api/twilio/status` emails a concise answered/missed call summary when Resend is configured.
+Answered calls are unchanged. `POST /api/twilio/status` emails an answered-call summary when Resend is configured.
+
+If the forwarded phone does not answer (`DialCallStatus` of `no-answer`, `busy`, `failed`, or `canceled`), `/api/twilio/status` plays a Taylor Crane Rentals voicemail greeting and records the caller (`POST /api/twilio/voicemail`). The 18-second `<Dial>` timeout is short of a cell carrier voicemail, which usually picks up around 25–30 seconds. Twilio also adds about five seconds to the timeout, so the phone rings closer to 23 seconds and still returns here before the carrier mailbox.
+
+The voicemail recording URL is saved on the `calls` row. One Resend email goes to `LEAD_NOTIFY_EMAILS` for that missed call, labeled as a missed call / voicemail, with the caller's number and the recording link. The dial-status callback and the recording callback share that alert, so the same call does not send two emails. A caller who hangs up without leaving a message still gets a single missed-call email noting that no voicemail was left.
 
 ## Scripts
 

@@ -1,4 +1,5 @@
 import { sql } from "@/lib/db";
+import { emailAlertsConfigured, sendLeadAlert, type LeadNotice } from "@/lib/notify";
 
 const WINDOW_MS = 15 * 60 * 1000;
 const MAX_PER_WINDOW = 8;
@@ -50,27 +51,70 @@ function validEmail(email: string): boolean {
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) && email.length <= 120;
 }
 
-async function forwardLead(payload: Record<string, string>) {
+function databaseConfigured(): boolean {
+  return (process.env.DATABASE_URL?.trim() ?? "") !== "";
+}
+
+async function storeLead(lead: LeadNotice, userAgent: string | null): Promise<boolean> {
+  try {
+    await sql(
+      `insert into leads (name, company, phone, email, job_city, service, tonnage, lift_date, details, source_page, user_agent)
+       values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11)`,
+      [
+        lead.name,
+        lead.company || null,
+        lead.phone,
+        lead.email || null,
+        lead.jobCity,
+        lead.service || null,
+        lead.tonnage || null,
+        lead.liftDate || null,
+        lead.details,
+        lead.sourcePage || null,
+        userAgent,
+      ],
+    );
+    return true;
+  } catch (error) {
+    console.error("lead storage failed", error);
+    if (databaseConfigured()) {
+      console.error("DATABASE_URL is set but the Postgres insert failed; attempting email and webhook so the lead is not lost");
+    }
+    return false;
+  }
+}
+
+async function forwardLead(payload: Record<string, string>): Promise<boolean> {
   const webhook = process.env.LEAD_WEBHOOK_URL?.trim() ?? "";
-  if (!webhook) return;
+  if (!webhook) return false;
   let url: URL;
   try {
     url = new URL(webhook);
-  } catch {
-    return;
+  } catch (error) {
+    console.error("LEAD_WEBHOOK_URL is invalid", error);
+    return false;
   }
-  if (url.protocol !== "https:" && url.protocol !== "http:") return;
+  if (url.protocol !== "https:" && url.protocol !== "http:") {
+    console.error("LEAD_WEBHOOK_URL must be http or https");
+    return false;
+  }
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 4000);
   try {
-    await fetch(url, {
+    const response = await fetch(url, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload),
       signal: controller.signal,
     });
-  } catch {
-    // Quote intake still succeeds if the optional webhook is down.
+    if (!response.ok) {
+      console.error("lead webhook failed", { status: response.status });
+      return false;
+    }
+    return true;
+  } catch (error) {
+    console.error("lead webhook request failed", error);
+    return false;
   } finally {
     clearTimeout(timer);
   }
@@ -97,7 +141,7 @@ export async function POST(request: Request) {
     return Response.json({ ok: true });
   }
 
-  const lead = {
+  const lead: LeadNotice = {
     name: asString(body.name, 80),
     company: asString(body.company, 120),
     phone: asString(body.phone, 40),
@@ -126,28 +170,31 @@ export async function POST(request: Request) {
     return Response.json({ ok: false, error: "Add a short description of the lift." }, { status: 400 });
   }
 
-  try {
-    await sql(
-      `insert into leads (name, company, phone, email, job_city, service, tonnage, lift_date, details, source_page, user_agent)
-       values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11)`,
-      [
-        lead.name,
-        lead.company || null,
-        lead.phone,
-        lead.email || null,
-        lead.jobCity,
-        lead.service || null,
-        lead.tonnage || null,
-        lead.liftDate || null,
-        lead.details,
-        lead.sourcePage || null,
-        asString(request.headers.get("user-agent"), 300) || null,
-      ],
-    );
-  } catch {
-    console.error("lead storage unavailable");
+  const stored = await storeLead(lead, asString(request.headers.get("user-agent"), 300) || null);
+  const emailed = emailAlertsConfigured() ? await sendLeadAlert(lead) : false;
+  const webhookConfigured = Boolean(process.env.LEAD_WEBHOOK_URL?.trim());
+  const webhooked = webhookConfigured ? await forwardLead(lead) : false;
+  const delivered = emailed || webhooked;
+
+  console.info("lead intake result", {
+    stored,
+    emailed,
+    webhooked,
+    emailConfigured: emailAlertsConfigured(),
+    webhookConfigured,
+    databaseConfigured: databaseConfigured(),
+  });
+
+  if (stored || delivered) {
+    if (!stored) {
+      console.error("lead was not stored but email or webhook delivery succeeded");
+    }
+    return Response.json({ ok: true });
   }
 
-  await forwardLead(lead);
-  return Response.json({ ok: true });
+  console.error("lead intake failed: storage and email/webhook delivery both failed");
+  return Response.json(
+    { ok: false, error: "The quote desk could not save this request. Call dispatch and we will take the details by phone." },
+    { status: 500 },
+  );
 }

@@ -9,6 +9,7 @@ if (url === "" || files.length === 0) {
   console.log("migrate: nothing to do");
   process.exit(0);
 }
+console.log(`migrate: ${files.length} migration file(s) in sorted order`);
 const client = new pg.Client({
   connectionString: process.env.DATABASE_URL_UNPOOLED?.trim() || url,
 });
@@ -22,7 +23,11 @@ try {
   const done = new Set(
     (await client.query("select name from schema_migrations")).rows.map((r) => r.name),
   );
-  for (const file of files.filter((f) => !done.has(f))) {
+  for (const file of files) {
+    if (done.has(file)) {
+      console.log(`migrate: already applied ${file}`);
+      continue;
+    }
     await client.query("begin");
     try {
       await client.query(await readFile(`migrations/${file}`, "utf8"));

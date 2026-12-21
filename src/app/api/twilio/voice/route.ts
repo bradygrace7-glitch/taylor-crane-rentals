@@ -1,6 +1,7 @@
 import { databaseConfigured, logInboundCall } from "@/lib/calls";
 import {
   callbackUrl,
+  DIAL_TIMEOUT_SECONDS,
   escapeXml,
   forbiddenTwilioResponse,
   isE164,
@@ -48,6 +49,6 @@ export async function POST(request: Request) {
   const dialTo = escapeXml(forwardPhone);
 
   return twimlResponse(
-    `<Dial record="record-from-answer-dual" recordingStatusCallback="${recordingCallback}" action="${statusCallback}" timeout="25"><Number url="${whisperUrl}">${dialTo}</Number></Dial>`,
+    `<Dial record="record-from-answer-dual" recordingStatusCallback="${recordingCallback}" action="${statusCallback}" timeout="${DIAL_TIMEOUT_SECONDS}"><Number url="${whisperUrl}">${dialTo}</Number></Dial>`,
   );
 }

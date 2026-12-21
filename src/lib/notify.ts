@@ -22,6 +22,8 @@ export type CallNotice = {
   durationSeconds: number | null;
   recordingUrl: string;
   callSid: string;
+  /** Missed-call fallback voicemail, as opposed to a bridged call summary. */
+  voicemail?: boolean;
 };
 
 function notifyRecipients(): string[] {
@@ -186,34 +188,56 @@ function callOutcome(status: string): "answered" | "missed" {
   return "missed";
 }
 
+function recordingPlaybackUrl(url: string): string {
+  const value = url.trim();
+  if (!value) return "";
+  try {
+    const parsed = new URL(value);
+    if (/\.(mp3|wav)$/i.test(parsed.pathname)) return value;
+    parsed.pathname = `${parsed.pathname}.mp3`;
+    return parsed.toString();
+  } catch {
+    return /\.(mp3|wav)$/i.test(value) ? value : `${value}.mp3`;
+  }
+}
+
 export async function sendCallAlert(call: CallNotice): Promise<boolean> {
   if (!emailAlertsConfigured()) return false;
 
   const timestamp = chicagoTimestamp();
-  const outcome = callOutcome(call.status);
+  const voicemail = call.voicemail === true;
+  const leftMessage = voicemail && Boolean(call.recordingUrl.trim());
+  const outcome = voicemail ? "missed" : callOutcome(call.status);
   const duration =
     call.durationSeconds == null ? "—" : `${call.durationSeconds} second${call.durationSeconds === 1 ? "" : "s"}`;
   const caller = call.fromNumber || "unknown caller";
-  const subject =
-    outcome === "answered"
+  const recordingUrl = voicemail ? recordingPlaybackUrl(call.recordingUrl) : call.recordingUrl;
+  const subject = voicemail
+    ? leftMessage
+      ? `Missed call voicemail from ${caller}`
+      : `Missed call from ${caller} — no voicemail left`
+    : outcome === "answered"
       ? `Answered call from ${caller} (${duration})`
       : `Missed call from ${caller}`;
+  const outcomeLabel = voicemail
+    ? leftMessage
+      ? "Missed call / voicemail"
+      : "Missed call — no voicemail left"
+    : outcome === "answered"
+      ? "Answered"
+      : "Missed / no-answer";
 
   const rows: Array<[string, string, string?]> = [
     ["Caller", caller, telHref(caller) || undefined],
     ["Tracking number", call.toNumber],
     ["Forwarded to", call.forwardedTo, telHref(call.forwardedTo) || undefined],
-    ["Outcome", outcome === "answered" ? "Answered" : "Missed / no-answer"],
+    ["Outcome", outcomeLabel],
     ["Status", call.status || "unknown"],
     ["Duration", duration],
     ["Call SID", call.callSid],
-    ["Recording", call.recordingUrl, call.recordingUrl || undefined],
+    [voicemail ? "Voicemail" : "Recording", recordingUrl, recordingUrl || undefined],
     ["Timestamp", timestamp],
   ];
-
-  const text = ["Taylor Crane Rentals call log", "", ...rows.map(([label, value]) => `${label}: ${display(value)}`)].join(
-    "\n",
-  );
 
   const htmlRows = rows
     .map(([label, value, href]) => {
@@ -223,10 +247,24 @@ export async function sendCallAlert(call: CallNotice): Promise<boolean> {
     })
     .join("");
 
+  const intro = voicemail
+    ? leftMessage
+      ? "Missed call. The forwarding phone did not answer, and the caller left a voicemail."
+      : "Missed call. The forwarding phone did not answer, and the caller did not leave a voicemail."
+    : "";
+
+  const text = [
+    "Taylor Crane Rentals call log",
+    ...(intro ? ["", intro] : []),
+    "",
+    ...rows.map(([label, value]) => `${label}: ${display(value)}`),
+  ].join("\n");
+
   const html = `<!doctype html>
 <html>
   <body style="font-family:Arial,sans-serif;line-height:1.45;color:#1a1a1a;">
     <h1 style="font-size:20px;margin:0 0 12px;">${escapeHtml(subject)}</h1>
+    ${intro ? `<p style="margin:0 0 12px;">${escapeHtml(intro)}</p>` : ""}
     <table style="border-collapse:collapse;">${htmlRows}</table>
   </body>
 </html>`;

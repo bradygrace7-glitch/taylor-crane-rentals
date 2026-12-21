@@ -70,6 +70,44 @@ export function isE164(phone: string): boolean {
   return /^\+[1-9]\d{7,14}$/.test(phone);
 }
 
+/** Ring long enough for a person, and hang up before a cell carrier voicemail (~25–30s). Twilio adds about 5s to this value. */
+export const DIAL_TIMEOUT_SECONDS = 18;
+
+const MISSED_DIAL_STATUSES = new Set(["no-answer", "busy", "failed", "canceled"]);
+
+export function isMissedDialStatus(status: string): boolean {
+  return MISSED_DIAL_STATUSES.has(status.trim().toLowerCase());
+}
+
+export const VOICEMAIL_GREETING =
+  "Thanks for calling Taylor Crane Rentals. We're out on a job site right now. Please leave your name, callback number, and a quick note on your lift, and we'll call you right back.";
+
+export const VOICEMAIL_THANKS = "Thanks. We'll call you right back.";
+
+export const VOICEMAIL_MAX_LENGTH_SECONDS = 120;
+
+/**
+ * The parent call is still in Twilio's control when Dial's action URL is fetched
+ * after a timeout. A hung-up caller is reported as completed or canceled, and
+ * will not hear a new prompt.
+ */
+export function callerAvailableForVoicemail(params: TwilioParams): boolean {
+  const callStatus = param(params, "CallStatus").toLowerCase();
+  return (
+    callStatus === "" ||
+    callStatus === "queued" ||
+    callStatus === "ringing" ||
+    callStatus === "in-progress"
+  );
+}
+
+export function voicemailTwiml(actionUrl: string, recordingStatusCallback: string): string {
+  const prompt = escapeXml(VOICEMAIL_GREETING);
+  const action = escapeXml(actionUrl);
+  const recordingCallback = escapeXml(recordingStatusCallback);
+  return `<Say voice="alice">${prompt}</Say><Record action="${action}" method="POST" maxLength="${VOICEMAIL_MAX_LENGTH_SECONDS}" playBeep="true" timeout="5" finishOnKey="#" trim="trim-silence" recordingStatusCallback="${recordingCallback}" recordingStatusCallbackMethod="POST" recordingStatusCallbackEvent="completed"/>`;
+}
+
 function signedUrl(request: Request): string {
   const origin = publicOrigin(request);
   try {

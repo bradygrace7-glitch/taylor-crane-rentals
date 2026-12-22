@@ -20,7 +20,8 @@ Set these in Vercel (and locally in `.env.local`) as needed:
 | `RESEND_API_KEY` | Resend API key used to send instant lead and call-summary emails. |
 | `LEAD_NOTIFY_EMAILS` | Comma-separated recipient list for lead and missed-call alerts. |
 | `LEAD_FROM_EMAIL` | Optional From address. Defaults to `Taylor Crane Rentals <onboarding@resend.dev>`. |
-| `LEAD_FORWARD_PHONE` | E.164 dispatch number Twilio dials, for example `+14695712135`. If unset, callers hear that dispatch is unavailable and are asked to submit a quote online. |
+| `LEAD_CALL_MODE` | Set to `voicemail` (case-insensitive) to send inbound calls straight to voicemail without dialing a forwarding phone. |
+| `LEAD_FORWARD_PHONE` | E.164 dispatch number Twilio dials, for example `+14695712135`. If unset, or if `LEAD_CALL_MODE` is `voicemail`, callers hear the voicemail greeting and can leave a message. |
 | `NEXT_PUBLIC_PHONE_DISPLAY` | Public tracking number shown on the site, for example `(512) 555-0194`. |
 | `NEXT_PUBLIC_PHONE_HREF` | `tel:` link for the public tracking number, for example `tel:+15125550194`. |
 | `LEAD_WEBHOOK_URL` | Optional HTTPS webhook that receives validated quote requests as JSON. |
@@ -49,7 +50,9 @@ Point the Twilio number Voice URL to:
 https://taylorcranerentals.com/api/twilio/voice
 ```
 
-The voice route dials `LEAD_FORWARD_PHONE` for 18 seconds with no greeting to the caller. It plays a whisper only to the person who answers, records the bridged call, and posts callbacks to:
+When `LEAD_CALL_MODE` is `voicemail`, or `LEAD_FORWARD_PHONE` is empty, the voice route logs the call with `forwardedTo` empty and `status` `voicemail`, then plays the voicemail greeting and records the caller. Twilio never dials a forwarding phone on that path.
+
+Otherwise the voice route dials `LEAD_FORWARD_PHONE` for 18 seconds with no greeting to the caller. It plays a whisper only to the person who answers, records the bridged call, and posts callbacks to:
 
 - `POST /api/twilio/whisper`
 - `POST /api/twilio/recording`

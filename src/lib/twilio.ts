@@ -80,7 +80,7 @@ export function isMissedDialStatus(status: string): boolean {
 }
 
 export const VOICEMAIL_GREETING =
-  "Thanks for calling Taylor Crane Rentals. We're out on a job site right now. Please leave your name, callback number, and a quick note on your lift, and we'll call you right back.";
+  "Thanks for calling Taylor Crane Rentals. Our dispatch team is out on a job site right now. Please leave your name, callback number, and a quick note on your lift after the beep, or request a quote anytime at taylorcranerentals.com, and we'll get right back to you.";
 
 export const VOICEMAIL_THANKS = "Thanks. We'll call you right back.";
 

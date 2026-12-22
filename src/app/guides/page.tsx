@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { IndexGrid } from "@/components/IndexGrid";
 import { JsonLd } from "@/components/JsonLd";
 import { guides } from "@/lib/content/guides";
@@ -29,6 +30,18 @@ export default function GuidesPage() {
         basePath="/guides"
         items={guides}
       />
+      <div className="mx-auto max-w-6xl px-4 pb-12">
+        <Link
+          href="/guides/taylor-crane-rental-companies-compared"
+          className="block rounded-lg border border-charcoal/10 bg-card p-5 hover:border-amber"
+        >
+          <h2 className="font-display text-3xl">Taylor crane rental companies compared</h2>
+          <p className="mt-2 text-sm leading-6 text-steel">
+            Neutral comparison of crane rental options serving Taylor and Williamson County, including local operators
+            and national fleets. Last verified December 21, 2026.
+          </p>
+        </Link>
+      </div>
     </>
   );
 }

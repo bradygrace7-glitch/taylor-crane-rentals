@@ -2,7 +2,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteForm } from "@/components/QuoteForm";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
-import { getPhoneDisplay, getPhoneHref } from "@/lib/site";
+import { CONTACT_EMAIL, CONTACT_EMAIL_HREF, getPhoneDisplay, getPhoneHref } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Free Lift Quote | Crane Rental Taylor TX",
@@ -46,6 +46,10 @@ export default function QuotePage() {
           Prefer to talk it through?{" "}
           <a href={phoneHref} className="font-semibold text-amber-dark underline">
             Call {phoneDisplay}
+          </a>
+          {" "}or email{" "}
+          <a href={CONTACT_EMAIL_HREF} className="font-semibold text-amber-dark underline">
+            {CONTACT_EMAIL}
           </a>
         </p>
       </div>

@@ -12,6 +12,8 @@ export type LeadNotice = {
   liftDate: string;
   details: string;
   sourcePage: string;
+  howFound: string;
+  aiQuery: string;
 };
 
 export type CallNotice = {
@@ -139,6 +141,8 @@ function leadRows(lead: LeadNotice, timestamp: string): Array<[string, string, s
     ["Crane class", lead.tonnage],
     ["Preferred date", lead.liftDate],
     ["Lift details", lead.details],
+    ["How did you find us?", lead.howFound],
+    ["What did you search or ask?", lead.aiQuery],
     ["Source page", page || lead.sourcePage, page || undefined],
     ["Timestamp", timestamp],
   ];

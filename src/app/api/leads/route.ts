@@ -15,9 +15,27 @@ type LeadBody = {
   tonnage?: unknown;
   liftDate?: unknown;
   details?: unknown;
+  howFound?: unknown;
+  aiQuery?: unknown;
   website?: unknown;
   sourcePage?: unknown;
 };
+
+const HOW_FOUND_OPTIONS = new Set([
+  "Google Search",
+  "Bing",
+  "ChatGPT / Claude / AI Search",
+  "Referral",
+  "Other",
+]);
+
+function detailsWithAttribution(details: string, howFound: string, aiQuery: string): string {
+  const extras: string[] = [];
+  if (howFound) extras.push(`How did you find us: ${howFound}`);
+  if (aiQuery) extras.push(`What did you search or ask: ${aiQuery}`);
+  if (extras.length === 0) return details;
+  return `${details}\n\n${extras.join("\n")}`;
+}
 
 function asString(value: unknown, max: number): string {
   if (typeof value !== "string") return "";
@@ -69,7 +87,7 @@ async function storeLead(lead: LeadNotice, userAgent: string | null): Promise<bo
         lead.service || null,
         lead.tonnage || null,
         lead.liftDate || null,
-        lead.details,
+        detailsWithAttribution(lead.details, lead.howFound, lead.aiQuery),
         lead.sourcePage || null,
         userAgent,
       ],
@@ -152,6 +170,8 @@ export async function POST(request: Request) {
     liftDate: asString(body.liftDate, 40),
     details: asString(body.details, 4000),
     sourcePage: asString(body.sourcePage, 200),
+    howFound: HOW_FOUND_OPTIONS.has(asString(body.howFound, 80)) ? asString(body.howFound, 80) : "",
+    aiQuery: asString(body.howFound, 80) === "ChatGPT / Claude / AI Search" ? asString(body.aiQuery, 500) : "",
   };
 
   if (lead.name.length < 2) {

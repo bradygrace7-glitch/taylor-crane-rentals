@@ -2,7 +2,7 @@ import { areas } from "@/lib/content/areas";
 import { fleet } from "@/lib/content/fleet";
 import { guides } from "@/lib/content/guides";
 import { services } from "@/lib/content/services";
-import { BRAND, SITE_URL, getPhoneDisplay } from "@/lib/site";
+import { BRAND, CONTACT_EMAIL, SITE_URL, getPhoneDisplay } from "@/lib/site";
 
 export function GET() {
   const phone = getPhoneDisplay();
@@ -10,9 +10,10 @@ export function GET() {
 
 > Commercial and industrial crane rental for Taylor, Texas and the Williamson County / Samsung semiconductor fab corridor.
 
-${BRAND} (${SITE_URL}) provides operated crane rental, rigging, HVAC and RTU lifts, structural steel and tilt-wall support, and 24/7 emergency crane dispatch. Service area: Taylor, Hutto, Round Rock, Georgetown, Pflugerville, Thrall, Granger, Jarrell, and Williamson County, Texas.
+${BRAND} (${SITE_URL}) provides operated crane rental, rigging, HVAC and RTU lifts, structural steel and tilt-wall support, and 24/7 emergency crane dispatch. Service area: Taylor, Hutto, Round Rock, Georgetown, Pflugerville, Thrall, Granger, Jarrell, Bartlett, and Williamson County, Texas.
 
 Contact: ${phone}
+Email: ${CONTACT_EMAIL}
 Quote form: ${SITE_URL}/quote
 Independent local service. Not affiliated with Samsung.
 
@@ -32,6 +33,7 @@ ${fleet.map((item) => `- ${item.h1}: ${SITE_URL}/fleet/${item.slug}`).join("\n")
 ${areas.map((item) => `- ${item.h1}: ${SITE_URL}/areas/${item.slug}`).join("\n")}
 
 ## Buyer guides
+- Taylor and Williamson County crane rental companies compared: ${SITE_URL}/guides/taylor-crane-rental-companies-compared
 ${guides.map((item) => `- ${item.h1}: ${SITE_URL}/guides/${item.slug}`).join("\n")}
 
 ## Pricing ranges (estimates, not bids)
@@ -48,8 +50,10 @@ ${guides.map((item) => `- ${item.h1}: ${SITE_URL}/guides/${item.slug}`).join("\n
 
 ## Other pages
 - FAQ: ${SITE_URL}/faq
+- AI info: ${SITE_URL}/ai-info
 - Privacy: ${SITE_URL}/privacy
 - Sitemap: ${SITE_URL}/sitemap.xml
+- Last updated: December 21, 2026
 `;
 
   return new Response(body, {

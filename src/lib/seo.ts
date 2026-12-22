@@ -102,6 +102,35 @@ export function faqJsonLd(faqs: { q: string; a: string }[]) {
   };
 }
 
+export function articleJsonLd({
+  headline,
+  description,
+  path,
+  dateModified,
+  authorName,
+}: {
+  headline: string;
+  description: string;
+  path: string;
+  dateModified: string;
+  authorName: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline,
+    description,
+    url: absoluteUrl(path),
+    dateModified,
+    author: {
+      "@type": "Person",
+      name: authorName,
+    },
+    publisher: { "@id": `${SITE_URL}/#business` },
+    mainEntityOfPage: absoluteUrl(path),
+  };
+}
+
 export function serviceJsonLd({
   name,
   description,

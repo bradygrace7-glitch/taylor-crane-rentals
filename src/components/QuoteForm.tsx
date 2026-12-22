@@ -25,6 +25,16 @@ const TONNAGE = [
   "200-ton+",
 ];
 
+const HOW_FOUND = [
+  "Google Search",
+  "Bing",
+  "ChatGPT / Claude / AI Search",
+  "Referral",
+  "Other",
+];
+
+const AI_SEARCH = "ChatGPT / Claude / AI Search";
+
 type QuoteFormProps = {
   sourcePage: string;
   compact?: boolean;
@@ -33,6 +43,7 @@ type QuoteFormProps = {
 export function QuoteForm({ sourcePage, compact = false }: QuoteFormProps) {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [message, setMessage] = useState("");
+  const [howFound, setHowFound] = useState("");
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -54,6 +65,8 @@ export function QuoteForm({ sourcePage, compact = false }: QuoteFormProps) {
           tonnage: data.get("tonnage"),
           liftDate: data.get("liftDate"),
           details: data.get("details"),
+          howFound: data.get("howFound"),
+          aiQuery: data.get("aiQuery"),
           website: data.get("website"),
           sourcePage,
         }),
@@ -65,6 +78,7 @@ export function QuoteForm({ sourcePage, compact = false }: QuoteFormProps) {
         return;
       }
       setStatus("sent");
+      setHowFound("");
       form.reset();
     } catch {
       setStatus("error");
@@ -145,6 +159,33 @@ export function QuoteForm({ sourcePage, compact = false }: QuoteFormProps) {
             className="mt-1 w-full rounded border border-white/15 bg-slate px-3 py-2 text-sand"
           />
         </label>
+        <label className={`block text-sm ${compact ? "" : "md:col-span-2"}`}>
+          How did you find us?
+          <select
+            name="howFound"
+            value={howFound}
+            onChange={(event) => setHowFound(event.target.value)}
+            className="mt-1 w-full rounded border border-white/15 bg-slate px-3 py-2 text-sand"
+          >
+            <option value="">Optional</option>
+            {HOW_FOUND.map((item) => (
+              <option key={item} value={item}>
+                {item}
+              </option>
+            ))}
+          </select>
+        </label>
+        {howFound === AI_SEARCH ? (
+          <label className={`block text-sm ${compact ? "" : "md:col-span-2"}`}>
+            What did you search or ask?
+            <input
+              name="aiQuery"
+              maxLength={500}
+              placeholder="Optional. The question you asked ChatGPT, Claude, or another AI search tool."
+              className="mt-1 w-full rounded border border-white/15 bg-slate px-3 py-2 text-sand"
+            />
+          </label>
+        ) : null}
         <div className="hidden" aria-hidden="true">
           <label>
             Website

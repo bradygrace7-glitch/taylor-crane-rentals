@@ -3,6 +3,8 @@ export const BRAND = "Taylor Crane Rentals";
 export const BRAND_SHORT = "Taylor Crane";
 export const DEFAULT_PHONE_DISPLAY = "(512) 555-0194";
 export const DEFAULT_PHONE_HREF = "tel:+15125550194";
+export const CONTACT_EMAIL = "dispatch@taylorcranerentals.com";
+export const CONTACT_EMAIL_HREF = "mailto:dispatch@taylorcranerentals.com";
 
 export function getPhoneDisplay(): string {
   return process.env.NEXT_PUBLIC_PHONE_DISPLAY?.trim() || DEFAULT_PHONE_DISPLAY;
@@ -48,6 +50,7 @@ export const NAV = [
   { href: "/fleet", label: "Fleet" },
   { href: "/areas", label: "Service Areas" },
   { href: "/guides", label: "Guides" },
+  { href: "/guides/taylor-crane-rental-companies-compared", label: "Compare" },
   { href: "/faq", label: "FAQ" },
   { href: "/quote", label: "Get a Quote" },
 ] as const;

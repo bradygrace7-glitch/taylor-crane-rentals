@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { areas } from "@/lib/content/areas";
 import { services } from "@/lib/content/services";
-import { BRAND } from "@/lib/site";
+import { BRAND, CONTACT_EMAIL, CONTACT_EMAIL_HREF } from "@/lib/site";
 
 export function Footer({ phoneDisplay, phoneHref }: { phoneDisplay: string; phoneHref: string }) {
   return (
@@ -14,6 +14,9 @@ export function Footer({ phoneDisplay, phoneHref }: { phoneDisplay: string; phon
           </p>
           <a href={phoneHref} className="mt-3 inline-block font-semibold text-amber">
             {phoneDisplay}
+          </a>
+          <a href={CONTACT_EMAIL_HREF} className="mt-2 block text-sm font-semibold text-amber">
+            {CONTACT_EMAIL}
           </a>
         </div>
         <div>
@@ -42,7 +45,9 @@ export function Footer({ phoneDisplay, phoneHref }: { phoneDisplay: string; phon
             <li><Link href="/quote">Free lift quote</Link></li>
             <li><Link href="/fleet">Fleet and tonnage</Link></li>
             <li><Link href="/guides">Buyer guides</Link></li>
+            <li><Link href="/guides/taylor-crane-rental-companies-compared">Crane companies compared</Link></li>
             <li><Link href="/faq">FAQ</Link></li>
+            <li><Link href="/ai-info">AI info</Link></li>
             <li><Link href="/privacy">Privacy policy</Link></li>
             <li><Link href="/llms.txt">llms.txt</Link></li>
           </ul>

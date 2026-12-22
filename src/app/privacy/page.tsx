@@ -31,7 +31,8 @@ export default function PrivacyPage() {
       <div className="mt-6 space-y-4 leading-7 text-steel">
         <p>
           {BRAND} collects the information you submit on quote forms so dispatch can respond to a crane rental or lift request.
-          That information typically includes your name, company, phone number, email, job city, service interest, and lift details.
+          That information typically includes your name, company, phone number, email, job city, service interest, lift details,
+          and optional answers about how you found the site.
         </p>
         <p>
           Quote requests are stored so the lead can be followed up. If a lead webhook is configured by the site operator, the same

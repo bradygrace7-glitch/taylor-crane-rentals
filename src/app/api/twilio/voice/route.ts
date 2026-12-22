@@ -9,10 +9,15 @@ import {
   readTwilioParams,
   twilioRequestAllowed,
   twimlResponse,
+  voicemailTwiml,
 } from "@/lib/twilio";
 
 const UNAVAILABLE =
   "Our dispatch line is temporarily unavailable. Please submit a quote request at taylorcranerentals.com.";
+
+function voicemailCallMode(): boolean {
+  return (process.env.LEAD_CALL_MODE?.trim() ?? "").toLowerCase() === "voicemail";
+}
 
 export async function POST(request: Request) {
   const params = await readTwilioParams(request);
@@ -24,9 +29,29 @@ export async function POST(request: Request) {
   const callStatus = param(params, "CallStatus") || "ringing";
   const forwardPhone = process.env.LEAD_FORWARD_PHONE?.trim() ?? "";
   const canForward = isE164(forwardPhone);
+  const voicemailOnly = voicemailCallMode() || forwardPhone === "";
 
   if (forwardPhone && !canForward) {
     console.error("LEAD_FORWARD_PHONE must be an E.164 number such as +14695712135");
+  }
+
+  if (voicemailOnly) {
+    if (databaseConfigured()) {
+      await logInboundCall({
+        callSid,
+        fromNumber,
+        toNumber,
+        forwardedTo: "",
+        status: "voicemail",
+      });
+    }
+
+    return twimlResponse(
+      voicemailTwiml(
+        callbackUrl(request, "/api/twilio/voicemail"),
+        callbackUrl(request, "/api/twilio/recording?voicemail=1"),
+      ),
+    );
   }
 
   if (databaseConfigured()) {

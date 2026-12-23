@@ -1,9 +1,16 @@
 export type FaqItem = { q: string; a: string };
 
+export type ContentSubsection = {
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+};
+
 export type ContentSection = {
   heading: string;
   paragraphs: string[];
   bullets?: string[];
+  subsections?: ContentSubsection[];
 };
 
 export type ContentPage = {
@@ -15,5 +22,6 @@ export type ContentPage = {
   intro: string;
   sections: ContentSection[];
   faqs: FaqItem[];
+  faqHeading?: string;
   related: { href: string; label: string }[];
 };

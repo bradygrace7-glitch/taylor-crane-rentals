@@ -627,6 +627,8 @@ export const services: ContentPage[] = [
     related: [
       { href: "/services/boom-truck-rental", label: "Boom truck rental" },
       { href: "/areas/pflugerville-tx", label: "Pflugerville crane rental" },
+      { href: "/areas/round-rock-tx", label: "Round Rock crane rental" },
+      { href: "/areas/georgetown-tx", label: "Georgetown crane rental" },
       { href: "/fleet/30-ton-crane-rental", label: "30-ton crane rental" },
     ],
   },

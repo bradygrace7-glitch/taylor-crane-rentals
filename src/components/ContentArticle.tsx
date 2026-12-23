@@ -3,7 +3,48 @@ import type { ReactNode } from "react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { FaqList } from "@/components/FaqList";
 import { QuoteForm } from "@/components/QuoteForm";
-import type { ContentPage } from "@/lib/content/types";
+import { RichText } from "@/components/RichText";
+import type { ContentPage, ContentSubsection } from "@/lib/content/types";
+
+function SectionCopy({
+  paragraphs,
+  bullets,
+}: {
+  paragraphs: string[];
+  bullets?: string[];
+}) {
+  return (
+    <>
+      {paragraphs.map((paragraph) => (
+        <p key={paragraph} className="mt-3 leading-7 text-steel">
+          <RichText text={paragraph} />
+        </p>
+      ))}
+      {bullets ? (
+        <ul className="mt-3 list-disc space-y-1 pl-5 text-steel">
+          {bullets.map((bullet) => (
+            <li key={bullet}>
+              <RichText text={bullet} />
+            </li>
+          ))}
+        </ul>
+      ) : null}
+    </>
+  );
+}
+
+function Subsections({ items }: { items: ContentSubsection[] }) {
+  return (
+    <>
+      {items.map((item) => (
+        <div key={item.heading} className="mt-6">
+          <h3 className="font-display text-2xl text-charcoal">{item.heading}</h3>
+          <SectionCopy paragraphs={item.paragraphs} bullets={item.bullets} />
+        </div>
+      ))}
+    </>
+  );
+}
 
 export function ContentArticle({
   page,
@@ -22,28 +63,22 @@ export function ContentArticle({
         <Breadcrumbs items={crumbs} />
         <p className="mt-4 text-sm font-semibold uppercase tracking-wide text-amber-dark">{page.eyebrow}</p>
         <h1 className="mt-2 font-display text-4xl leading-tight text-charcoal md:text-5xl">{page.h1}</h1>
-        <p className="mt-4 text-lg leading-8 text-steel">{page.intro}</p>
+        <p className="mt-4 text-lg leading-8 text-steel">
+          <RichText text={page.intro} />
+        </p>
         {extra}
         {page.sections.map((section) => (
           <section key={section.heading} className="mt-8">
             <h2 className="font-display text-3xl text-charcoal">{section.heading}</h2>
-            {section.paragraphs.map((paragraph) => (
-              <p key={paragraph} className="mt-3 leading-7 text-steel">
-                {paragraph}
-              </p>
-            ))}
-            {section.bullets ? (
-              <ul className="mt-3 list-disc space-y-1 pl-5 text-steel">
-                {section.bullets.map((bullet) => (
-                  <li key={bullet}>{bullet}</li>
-                ))}
-              </ul>
-            ) : null}
+            <SectionCopy paragraphs={section.paragraphs} bullets={section.bullets} />
+            {section.subsections ? <Subsections items={section.subsections} /> : null}
           </section>
         ))}
         {page.faqs.length > 0 ? (
           <section className="mt-10">
-            <h2 className="font-display text-3xl text-charcoal">Questions about this page</h2>
+            <h2 className="font-display text-3xl text-charcoal">
+              {page.faqHeading ?? "Questions about this page"}
+            </h2>
             <div className="mt-4">
               <FaqList items={page.faqs} />
             </div>

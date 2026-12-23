@@ -33,6 +33,8 @@ export const areas: ContentPage[] = [
     ],
     related: [
       { href: "/areas/williamson-county-samsung-fab-corridor", label: "Samsung fab corridor" },
+      { href: "/areas/round-rock-tx", label: "Round Rock TX" },
+      { href: "/areas/georgetown-tx", label: "Georgetown TX" },
       { href: "/guides/taylor-tx-crane-rental-pricing", label: "Taylor pricing guide" },
       { href: "/quote", label: "Get a Taylor lift quote" },
     ],
@@ -71,60 +73,282 @@ export const areas: ContentPage[] = [
     slug: "round-rock-tx",
     title: "Crane Rental Round Rock TX",
     description:
-      "Crane rental in Round Rock, TX for commercial HVAC, steel, and tight urban setups. Permits, operated cranes, and Williamson County coverage.",
+      "Round Rock, TX crane rental for HVAC, steel, medical campuses, and I-35 commercial sites. Operated cranes, permit planning, and Williamson County dispatch.",
     h1: "Crane Rental in Round Rock, TX",
     eyebrow: "Service area",
     intro:
-      "Round Rock crane work is often tighter than a rural pad: occupied retail, medical campuses, downtown streets, and office roofs. Taylor Crane Rentals plans Round Rock lifts around setback, traffic control, and any city occupancy permit the setup needs.",
+      "Round Rock crane rental covers commercial and industrial lifts in this I-35 city west of Taylor. Taylor Crane Rentals quotes operated cranes for Round Rock HVAC, steel, tilt-wall, campus, hospital, and equipment picks. Dispatch still runs from the Taylor corridor.",
     sections: [
       {
-        heading: "Urban and campus lifts",
+        heading: "What crane work looks like in Round Rock",
         paragraphs: [
-          "A Round Rock RTU changeout can need a larger crane than the unit weight suggests because the crane sits farther from the wall. Steel and tenant-finish picks add delivery windows and exclusion zones. We ask for the setup side and any property-manager rules.",
-          "Operated boom trucks and 30–100 ton hydraulic or all-terrain cranes cover most Round Rock commercial work. Heavier industrial picks step up from there.",
+          "Round Rock crane work is often tighter than a rural pad. Occupied retail, medical campuses, downtown streets, and office roofs shrink the setup. Radius across a parking lot or fire lane can force a larger crane.",
+          "Lifts are planned around setback, traffic control, ground bearing, and any City of Round Rock right-of-way permit the setup needs. Send the setup side, roof height, and photos with the quote.",
+        ],
+        subsections: [
+          {
+            heading: "Commercial construction, steel, and tilt-wall",
+            paragraphs: [
+              "Commercial shells and tenant finishes still need steel, joists, deck, and sometimes tilt-wall panels. [Structural steel erection](/services/structural-steel-erection) and [tilt-wall panel erection](/services/modular-tilt-wall-panel-erection) are quoted from drawings and the laydown plan. Occupied sites add delivery windows.",
+            ],
+          },
+          {
+            heading: "HVAC rooftop units on occupied buildings",
+            paragraphs: [
+              "HVAC and RTU changeouts are daily Round Rock crane work on retail, medical, school, and office roofs. Size the crane from unit weight, rigging, roof height, and setback. Cooling tonnage is not crane tonnage. See [HVAC and RTU lifts](/services/hvac-rooftop-unit-lifts). A boom truck covers many short-setback picks. A 30-ton or 50-ton crane is common when the crane sits farther out.",
+            ],
+          },
+          {
+            heading: "Industrial equipment setting",
+            paragraphs: [
+              "Round Rock has manufacturing and plant work, including large-motor production at TECO-Westinghouse on North I-35. Equipment sets, generators, chillers, and dock recoveries need radius and pad notes. [Heavy rigging and machinery moving](/services/heavy-rigging-machinery-moving) covers indoor and outdoor industrial moves. Longer-radius picks step up to 100-ton and larger all-terrain capacity.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Where Round Rock crane jobs usually happen",
+        paragraphs: [
+          "Round Rock sits on I-35 north of Austin, with commercial growth along University Boulevard, SH-45, US-79, and the east side toward SH-130. Those corridors create finished retail lots, hospital campuses, downtown streets, and industrial pads.",
+        ],
+        subsections: [
+          {
+            heading: "I-35, University Boulevard, and nearby retail",
+            paragraphs: [
+              "University Boulevard runs east from I-35 past IKEA Round Rock and the Round Rock Premium Outlets toward the Texas State University Round Rock Campus. La Frontera sits at I-35 and SH-45. US-79 serves Dell Diamond, Old Settlers Park, and Kalahari Resorts.",
+            ],
+          },
+          {
+            heading: "Medical campuses and occupied healthcare sites",
+            paragraphs: [
+              "Hospital campuses include St. David's Round Rock Medical Center, Baylor Scott & White Medical Center – Round Rock, and Ascension Seton Williamson. Healthcare picks often need an exclusion zone and a window that keeps emergency access open.",
+            ],
+          },
+          {
+            heading: "Corporate campuses and downtown streets",
+            paragraphs: [
+              "Dell Technologies lists its global headquarters at One Dell Way in Round Rock. Emerson has operated a Round Rock headquarters on West Louis Henna Boulevard since 2011. Campus work is usually private-property setup with facility rules and limited windows. Taylor Crane Rentals is independent and is not affiliated with those employers. Downtown and Main Street setups can be tight, with overhead lines and limited outrigger room.",
+            ],
+          },
+        ],
+        bullets: [
+          "I-35 commercial and industrial frontage",
+          "University Boulevard, IKEA, Premium Outlets, and the Texas State Round Rock campus",
+          "La Frontera at I-35 and SH-45",
+          "US-79 near Dell Diamond, Old Settlers Park, and Kalahari",
+          "Hospital campuses and downtown Main Street",
+        ],
+      },
+      {
+        heading: "How is a Round Rock crane rental quoted?",
+        paragraphs: [
+          "A Round Rock crane quote starts with load weight including rigging, pick and set radii, hook height, ground, overhead lines, date, and whether the owner wants an engineered lift plan. Nameplate tonnage is not capacity at radius. Use the [tonnage and reach selector](/guides/crane-tonnage-reach-selector) as a planning aid, then confirm against the chart.",
+          "Operated boom trucks and 30–100 ton hydraulic or all-terrain cranes cover most Round Rock commercial work. Heavier industrial picks step up from there. Planning ranges are on the [Taylor TX pricing guide](/guides/taylor-tx-crane-rental-pricing). Those figures are estimates, not a bid.",
+        ],
+        subsections: [
+          {
+            heading: "Do Round Rock street setups need a permit?",
+            paragraphs: [
+              "Often yes, if the crane, outriggers, or traffic control occupy a street, lane, sidewalk, or other public right-of-way. The City of Round Rock requires a right-of-way permit for work in city rights-of-way. Temporary traffic control needs a plan and advance notice. If the crane stays entirely on private property, a right-of-way permit is often unnecessary. Oversize travel can also need TxDOT permits.",
+            ],
+          },
+          {
+            heading: "Ground, access, and crane class",
+            paragraphs: [
+              "Finished lots can hide vaults, irrigation, and recently backfilled trenches. After rain, clay and fill change outrigger bearing. Mats or plates may be required. A [boom truck](/services/boom-truck-rental) fits many RTU jobs. A [50-ton crane](/fleet/50-ton-crane-rental) is the usual step-up for heavier HVAC and longer setbacks. A [100-ton crane](/fleet/100-ton-crane-rental) shows up when radius or industrial equipment demand more chart.",
+            ],
+          },
+          {
+            heading: "How does Taylor dispatch cover Round Rock?",
+            paragraphs: [
+              "Round Rock is on the Williamson County service map with Taylor, Hutto, Georgetown, and Pflugerville. Mobilization from the Taylor corridor is stated on the quote. Emergency calls are taken 24/7 when a crane and crew are on the board. Taylor remains the core market, including the Samsung fab corridor. See [crane rental in Taylor](/areas/taylor-tx) and the [Samsung fab corridor](/areas/williamson-county-samsung-fab-corridor).",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should a Round Rock buyer send before booking?",
+        paragraphs: [
+          "Send weight, dimensions, radius, height, setup photos, ground notes, and the preferred date. Drawings help on steel, tilt-wall, and plant equipment. Say if the site is a hospital, campus, occupied retail center, or downtown street. Use the [free lift quote form](/quote) or call dispatch. Email dispatch@taylorcranerentals.com if you already have drawings.",
         ],
       },
     ],
+    faqHeading: "Round Rock crane rental questions",
     faqs: [
       {
+        q: "Do you offer crane rental in Round Rock, TX?",
+        a: "Yes. Taylor Crane Rentals quotes operated crane rental for Round Rock commercial, medical, campus, and industrial lifts. Dispatch is planned from the Taylor corridor.",
+      },
+      {
         q: "Do Round Rock street crane setups need a permit?",
-        a: "Often yes if the crane or outriggers occupy the street or a lane. We flag permit needs during quoting.",
+        a: "Often yes if the crane, outriggers, or a lane closure occupy the street or another public right-of-way. We flag permit needs during quoting.",
+      },
+      {
+        q: "What size crane is typical for a Round Rock RTU changeout?",
+        a: "It depends on unit weight, roof height, and setback. A boom truck covers many short-radius picks. A 30-ton or 50-ton crane is common when the crane sits farther from the wall.",
+      },
+      {
+        q: "Can you lift HVAC units at Round Rock hospitals and occupied retail sites?",
+        a: "Yes. Send unit weights, roof height, the setup side, and any campus or property-manager rules. Weekend or early windows are available when a crew is on the board.",
+      },
+      {
+        q: "What does a Round Rock crane rental cost?",
+        a: "Operated crane rental in this Williamson County market is usually an hourly rate plus mobilization. Planning ranges are on the Taylor pricing guide. The written quote is the bid for your pick.",
       },
     ],
     related: [
+      { href: "/areas/taylor-tx", label: "Taylor TX crane rental" },
+      { href: "/areas/williamson-county-samsung-fab-corridor", label: "Samsung fab corridor" },
       { href: "/areas/georgetown-tx", label: "Georgetown TX" },
+      { href: "/areas/hutto-tx", label: "Hutto TX" },
       { href: "/areas/pflugerville-tx", label: "Pflugerville TX" },
+      { href: "/services/hvac-rooftop-unit-lifts", label: "HVAC RTU lifts" },
       { href: "/services/boom-truck-rental", label: "Boom truck rental" },
+      { href: "/services/structural-steel-erection", label: "Structural steel erection" },
+      { href: "/fleet/50-ton-crane-rental", label: "50-ton crane rental" },
+      { href: "/guides/taylor-tx-crane-rental-pricing", label: "Taylor pricing guide" },
+      { href: "/quote", label: "Get a Round Rock lift quote" },
     ],
   },
   {
     slug: "georgetown-tx",
     title: "Crane Rental Georgetown TX",
     description:
-      "Crane rental in Georgetown, TX for commercial construction, HVAC, and Williamson County industrial lifts north of Austin.",
+      "Georgetown, TX crane rental for downtown setups, HVAC, steel, and I-35 / SH-130 industrial parks. Operated cranes and Williamson County dispatch from Taylor.",
     h1: "Crane Rental in Georgetown, TX",
     eyebrow: "Service area",
     intro:
-      "Georgetown crane rental covers a growing commercial city and the industrial edges of northern Williamson County. Taylor Crane Rentals quotes operated cranes for Georgetown HVAC, steel, and equipment picks, with travel planned from the Taylor corridor.",
+      "Georgetown crane rental covers the Williamson County seat: a historic downtown square, commercial corridors, and industrial parks along I-35 and SH-130. Taylor Crane Rentals quotes operated cranes for Georgetown HVAC, steel, tilt-wall, and equipment picks. Travel is planned from the Taylor corridor.",
     sections: [
       {
-        heading: "Georgetown commercial and industrial work",
+        heading: "What crane work looks like in Georgetown",
         paragraphs: [
-          "Downtown and square-adjacent setups can be tight and permit-sensitive. Newer commercial corridors and industrial parks usually offer better crane pads. Limestone and fill conditions still deserve a ground check before outriggers go down.",
-          "If your Georgetown project is tied to supplier or logistics work feeding the Taylor fab corridor, say so on the quote form so lift-plan and documentation needs are scoped early.",
+          "Square-adjacent and Old Town setups are tight and often permit-sensitive. Newer commercial corridors and industrial parks usually offer better crane pads.",
+          "Limestone, fill, and recently backfilled trenches still deserve a ground check before outriggers go down. Send setup photos and whether the crane must occupy a street, alley, or public parking space.",
+        ],
+        subsections: [
+          {
+            heading: "Commercial construction, steel, and tilt-wall",
+            paragraphs: [
+              "Commercial growth along I-35, University Avenue, and Williams Drive includes retail, medical, and office buildings. [Structural steel erection](/services/structural-steel-erection) and [tilt-wall panel erection](/services/modular-tilt-wall-panel-erection) are quoted from drawings and the site plan. Sun City Texas adds occupied-site rules.",
+            ],
+          },
+          {
+            heading: "HVAC rooftop units on commercial roofs",
+            paragraphs: [
+              "HVAC and RTU lifts are routine on retail, medical, school, and municipal buildings. Size the crane from unit weight, roof height, and setback. A boom truck covers many short-radius picks. Longer setbacks push the chart toward a 30-ton or 50-ton crane. See [HVAC and RTU lifts](/services/hvac-rooftop-unit-lifts).",
+            ],
+          },
+          {
+            heading: "Industrial equipment setting and plant work",
+            paragraphs: [
+              "Georgetown has a manufacturing base. AirBorn, a Molex company, keeps headquarters and manufacturing at 3500 AirBorn Circle. Chatsworth Products manufactures ICT equipment on South Austin Avenue. CelLink operates at Gateway35 Commerce Center near I-35 and SH-130. Taylor Crane Rentals is independent and is not affiliated with those employers. [Heavy rigging and machinery moving](/services/heavy-rigging-machinery-moving) covers indoor and outdoor industrial moves.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Where Georgetown crane jobs usually happen",
+        paragraphs: [
+          "Georgetown sits on I-35 north of Round Rock, with SH-130 on the east side and the historic square near the center of the city. Industrial buildings cluster toward I-35 and SH-130. Downtown, the hospital, and Southwestern University create tighter setups.",
+        ],
+        subsections: [
+          {
+            heading: "Downtown square and Old Town streets",
+            paragraphs: [
+              "The Georgetown square and Old Town blocks have narrow streets, overhead lines, and limited outrigger room. A downtown pick often needs a smaller setup and city right-of-way coordination if the crane leaves private property. Williamson County government, the City of Georgetown, and Georgetown ISD are among the city's largest employers.",
+            ],
+          },
+          {
+            heading: "I-35, SH-130, and industrial parks",
+            paragraphs: [
+              "NorthPark35 is a Class A industrial park at I-35 and SH-130. Gateway35 Commerce Center sits nearby. County reporting has also named Georgetown Logistics Park, GTX Logistics Park, and Crosspoint Business District. Pads are usually better than downtown alleys. Georgetown Executive Airport at Johnny Gantt Field can add access limits nearby.",
+            ],
+          },
+          {
+            heading: "Hospital, university, and west-side commercial areas",
+            paragraphs: [
+              "St. David's Georgetown Hospital on Scenic Drive is the city's full-service hospital. Southwestern University is a major campus employer. Healthcare and campus picks often need an exclusion zone that keeps emergency or pedestrian routes open. Wolf Ranch, Williams Drive, and Sun City Texas add retail and amenity buildings with nearby traffic.",
+            ],
+          },
+        ],
+        bullets: [
+          "Historic downtown square and Old Town streets",
+          "I-35 and SH-130 industrial parks, including NorthPark35 and Gateway35",
+          "AirBorn, Chatsworth Products, and other Georgetown manufacturers",
+          "St. David's Georgetown Hospital and Southwestern University",
+          "Wolf Ranch, Williams Drive, and Sun City Texas commercial sites",
+        ],
+      },
+      {
+        heading: "How is a Georgetown crane rental quoted?",
+        paragraphs: [
+          "A Georgetown crane quote starts with load weight including rigging, pick and set radii, hook height, ground, overhead lines, date, and whether the owner wants an engineered lift plan. Nameplate tonnage is not capacity at radius. Use the [tonnage and reach selector](/guides/crane-tonnage-reach-selector) as a planning aid, then confirm against the chart.",
+          "Operated boom trucks and 30–100 ton hydraulic or all-terrain cranes cover most Georgetown commercial work. Industrial equipment and longer radii step up from there. Planning ranges are on the [Taylor TX pricing guide](/guides/taylor-tx-crane-rental-pricing). Those figures are estimates, not a bid.",
+        ],
+        subsections: [
+          {
+            heading: "Do Georgetown street setups need a permit?",
+            paragraphs: [
+              "Often yes, if the crane occupies a public street, sidewalk, alley, or right-of-way, or if traffic control closes a lane. Georgetown city code requires a right-of-way permit for temporary closure or blocking of a city sidewalk, street, or alley, and for occupying certain public parking spaces beyond the city's time limit. Private-property setups often do not need that permit. Downtown jobs should still be checked.",
+            ],
+          },
+          {
+            heading: "Ground, limestone, and crane class",
+            paragraphs: [
+              "Georgetown limestone and fill can look firm and still hide voids, trenches, or thin pavement. Outriggers need known bearing. Mats or plates may be required. A [boom truck](/services/boom-truck-rental) fits many commercial lots. A [50-ton crane](/fleet/50-ton-crane-rental) is the usual step-up for heavier HVAC and longer setbacks. A [100-ton crane](/fleet/100-ton-crane-rental) shows up when industrial equipment or long radius demand more chart.",
+            ],
+          },
+          {
+            heading: "How does Taylor dispatch cover Georgetown?",
+            paragraphs: [
+              "Georgetown is on the Williamson County service map with Taylor, Round Rock, and Jarrell. Mobilization from the Taylor corridor is stated on the quote. Emergency calls are taken 24/7 when a crane and crew are on the board. If the project feeds the Taylor fab corridor, say so on the quote form. See [crane rental in Taylor](/areas/taylor-tx), the [Samsung fab corridor](/areas/williamson-county-samsung-fab-corridor), and [Jarrell crane rental](/areas/jarrell-tx).",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should a Georgetown buyer send before booking?",
+        paragraphs: [
+          "Send weight, dimensions, radius, height, setup photos, ground notes, and the preferred date. Drawings help on steel, tilt-wall, and plant equipment. Say if the site is downtown, a hospital, a campus, retail, or an industrial park. Use the [free lift quote form](/quote) or call dispatch. Email dispatch@taylorcranerentals.com if you already have drawings.",
         ],
       },
     ],
+    faqHeading: "Georgetown crane rental questions",
     faqs: [
       {
         q: "Do you serve Georgetown job sites from Taylor?",
-        a: "Yes. Georgetown is inside the Williamson County service area. Mobilization is included on the quote.",
+        a: "Yes. Georgetown is inside the Williamson County service area. Taylor Crane Rentals quotes operated cranes for Georgetown HVAC, steel, and equipment picks. Mobilization is included on the quote.",
+      },
+      {
+        q: "Do Georgetown street or downtown crane setups need a permit?",
+        a: "Often yes if the crane, outriggers, or traffic control occupy a street, alley, sidewalk, or other public right-of-way. Georgetown requires a right-of-way permit to close or block city streets and sidewalks.",
+      },
+      {
+        q: "What crane work is common in Georgetown industrial parks?",
+        a: "Industrial parks along I-35 and SH-130 typically need equipment setting, dock recoveries, steel, and HVAC on warehouse or manufacturing roofs. Unfinished phases can still need mats or a rough-terrain crane.",
+      },
+      {
+        q: "Is Georgetown limestone a problem for crane outriggers?",
+        a: "Limestone can provide firm bearing, but fill, trenches, voids, and thin pavement still need a ground check. Tell dispatch about utilities, slopes, and recent excavation before the crane arrives.",
+      },
+      {
+        q: "What does a Georgetown crane rental cost?",
+        a: "Operated crane rental in this Williamson County market is usually an hourly rate plus mobilization. Planning ranges are on the Taylor pricing guide. The written quote is the bid for your pick.",
       },
     ],
     related: [
-      { href: "/areas/jarrell-tx", label: "Jarrell TX" },
+      { href: "/areas/taylor-tx", label: "Taylor TX crane rental" },
+      { href: "/areas/williamson-county-samsung-fab-corridor", label: "Samsung fab corridor" },
       { href: "/areas/round-rock-tx", label: "Round Rock TX" },
+      { href: "/areas/jarrell-tx", label: "Jarrell TX" },
+      { href: "/services/hvac-rooftop-unit-lifts", label: "HVAC RTU lifts" },
+      { href: "/services/heavy-rigging-machinery-moving", label: "Heavy rigging" },
+      { href: "/services/structural-steel-erection", label: "Structural steel erection" },
       { href: "/fleet/50-ton-crane-rental", label: "50-ton crane rental" },
+      { href: "/fleet/100-ton-crane-rental", label: "100-ton crane rental" },
+      { href: "/guides/commercial-lift-plan-checklist", label: "Lift plan checklist" },
+      { href: "/quote", label: "Get a Georgetown lift quote" },
     ],
   },
   {
@@ -256,6 +480,8 @@ export const areas: ContentPage[] = [
       { href: "/guides/samsung-corridor-heavy-lift-logistics", label: "Corridor logistics guide" },
       { href: "/fleet/200-ton-heavy-lift-crane-rental", label: "200-ton+ heavy lift" },
       { href: "/areas/taylor-tx", label: "Taylor TX crane rental" },
+      { href: "/areas/round-rock-tx", label: "Round Rock TX" },
+      { href: "/areas/georgetown-tx", label: "Georgetown TX" },
     ],
   },
 ];

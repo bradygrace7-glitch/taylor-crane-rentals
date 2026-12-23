@@ -97,7 +97,10 @@ export function faqJsonLd(faqs: { q: string; a: string }[]) {
     mainEntity: faqs.map((faq) => ({
       "@type": "Question",
       name: faq.q,
-      acceptedAnswer: { "@type": "Answer", text: faq.a },
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.a.replace(/\[([^\]]+)\]\((\/[^)\s]+)\)/g, "$1"),
+      },
     })),
   };
 }

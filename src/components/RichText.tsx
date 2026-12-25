@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 
-const LINK_PATTERN = /\[([^\]]+)\]\((\/[^)\s]+)\)/g;
+const LINK_PATTERN = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
 
 export function RichText({ text }: { text: string }) {
   const nodes: ReactNode[] = [];

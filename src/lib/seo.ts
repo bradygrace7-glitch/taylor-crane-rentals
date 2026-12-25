@@ -99,7 +99,7 @@ export function faqJsonLd(faqs: { q: string; a: string }[]) {
       name: faq.q,
       acceptedAnswer: {
         "@type": "Answer",
-        text: faq.a.replace(/\[([^\]]+)\]\((\/[^)\s]+)\)/g, "$1"),
+        text: faq.a.replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, "$1"),
       },
     })),
   };

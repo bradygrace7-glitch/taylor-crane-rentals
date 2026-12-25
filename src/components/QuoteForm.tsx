@@ -13,6 +13,10 @@ const SERVICES = [
   "Structural steel erection",
   "Tilt-wall or modular panels",
   "24/7 emergency crane service",
+  "Tree removal crane service",
+  "Truss setting crane rental",
+  "Hot tub, spa, and pool crane lifts",
+  "Shipping container placement",
   "Not sure yet",
 ];
 

@@ -6,7 +6,7 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Crane Rental Services in Taylor TX",
   description:
-    "Crane rental services for Taylor and Williamson County: all-terrain, hydraulic, RT, crawler, boom truck, rigging, HVAC, steel, tilt-wall, and emergency lifts.",
+    "Crane rental services for Taylor and Williamson County: all-terrain, hydraulic, RT, crawler, boom truck, rigging, HVAC, steel, tilt-wall, tree removal, trusses, spa lifts, containers, and emergency lifts.",
   path: "/services",
 });
 

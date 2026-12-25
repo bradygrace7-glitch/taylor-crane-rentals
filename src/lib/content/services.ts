@@ -9,7 +9,7 @@ export const services: ContentPage[] = [
     h1: "All-Terrain Crane Rental in Taylor and Williamson County",
     eyebrow: "Services",
     intro:
-      "All-terrain crane rental is the workhorse choice for Taylor, Hutto, Round Rock, and Samsung-corridor jobs that need highway travel plus strong capacity on the pad. Taylor Crane Rentals dispatches operated AT cranes with NCCCO-certified operators, OSHA 1926.1400 planning, and 24/7 support when the schedule moves.",
+      "[Taylor Crane Rentals](/) quotes all-terrain crane rental as the workhorse choice for Taylor, Hutto, Round Rock, and Samsung-corridor jobs that need highway travel plus strong capacity on the pad. Operated AT cranes ship with NCCCO-certified operators, OSHA 1926.1400 planning, and 24/7 support when the schedule moves.",
     sections: [
       {
         heading: "When an all-terrain crane is the right machine",
@@ -49,20 +49,21 @@ export const services: ContentPage[] = [
         ],
       },
       {
-        heading: "Williamson County AT job scenarios",
+        heading: "All-terrain picks on Taylor, Hutto, and Round Rock sites",
         paragraphs: [
           "A Taylor industrial pad may need a 150-ton AT to set a process skid over a pipe rack when the crane must stay outside the exclusion fence. A Hutto warehouse steel package may use a 100-ton AT because the laydown yard sits across the slab from the far bay. A Round Rock medical campus RTU replacement can jump from a boom truck to an AT once the crane has to sit beyond landscaping and a fire lane.",
           "Georgetown industrial parks usually offer better pads than square-adjacent streets. Pflugerville retail roofs often look like hydraulic-crane work until setback and screen height push the chart. In each case the AT is chosen for travel plus radius, not because the brochure tonnage matches the load.",
         ],
       },
       {
-        heading: "Pricing drivers for all-terrain rental",
+        heading: "What moves an all-terrain crane invoice",
         paragraphs: [
           "The hourly operated rate is only one line. Mobilization, counterweight haul, road permits, escorts, mats, riggers, a signal person, and an engineered lift plan change the total. A same-day local AT pick costs less to move than a 200-ton configuration that needs a planned route through Williamson County.",
           "Book AT work with enough lead time for the lift plan and permits. Emergency AT dispatch is possible when a machine is on the board, but heavy configurations are not impulse rentals. Call the number on this site or send weight, radius, city, and photos.",
         ],
       },
     ],
+    faqHeading: "All-terrain crane rental questions",
     faqs: [
       {
         q: "Can an all-terrain crane drive to a Taylor jobsite?",
@@ -99,7 +100,7 @@ export const services: ContentPage[] = [
     h1: "Mobile Hydraulic Crane Rental for Taylor, TX Jobsites",
     eyebrow: "Services",
     intro:
-      "Mobile hydraulic crane rental covers the truck cranes and hydraulic machines contractors call for everyday commercial lifts in Taylor and across Williamson County. These cranes set up quickly, carry useful boom length, and keep HVAC, steel, and equipment picks on schedule.",
+      "[Taylor Crane Rentals](/) quotes mobile hydraulic crane rental for the truck cranes and hydraulic machines contractors call for everyday commercial lifts in Taylor and across Williamson County. These cranes set up quickly, carry useful boom length, and keep HVAC, steel, and equipment picks on schedule.",
     sections: [
       {
         heading: "Hydraulic truck cranes for commercial work",
@@ -138,14 +139,14 @@ export const services: ContentPage[] = [
         ],
       },
       {
-        heading: "Local hydraulic crane scenarios",
+        heading: "Hydraulic truck-crane work from Taylor storefronts to Jarrell pads",
         paragraphs: [
           "Taylor commercial roofs along SH-79 often use a 30-ton or 50-ton hydraulic crane when the unit weight and setback fit. Hutto warehouse work may need more boom to clear a parapet from a gravel lot. Round Rock medical campuses frequently need a larger hydraulic crane because the machine cannot sit against the wall.",
           "Pflugerville shopping centers add light poles and landscaping. Georgetown industrial yards are usually more open, but limestone and fill still need a ground check. Jarrell pads can be windier, which matters for steel and long boom.",
         ],
       },
       {
-        heading: "Pricing drivers for hydraulic crane rental",
+        heading: "Hourly bands and adders on a hydraulic crane quote",
         paragraphs: [
           "Operated 30-ton class work in this market often plans around $175–$230 per hour. 50-ton work often plans around $220–$290 per hour. 100-ton hydraulic or AT work often plans around $320–$430 per hour. These are Central Texas planning ranges, not guaranteed quotes.",
           "The total moves with mobilization, minimum hours, overtime, mats, permits, riggers, and whether radius forced a larger crane. A straightforward local 50-ton day is a different invoice from a Sunday medical-campus pick with a street permit.",
@@ -160,6 +161,7 @@ export const services: ContentPage[] = [
         ],
       },
     ],
+    faqHeading: "Mobile hydraulic crane questions",
     faqs: [
       {
         q: "Is a mobile hydraulic crane the same as a boom truck?",
@@ -192,7 +194,7 @@ export const services: ContentPage[] = [
     h1: "Rough-Terrain Crane Rental for Williamson County Jobsites",
     eyebrow: "Services",
     intro:
-      "Rough-terrain crane rental fits sites that are not ready for a highway truck crane: graded pads, plant yards, and pick-and-carry work on firm ground. Taylor Crane Rentals supplies RT cranes for contractors building across the Samsung corridor and rural Williamson County.",
+      "[Taylor Crane Rentals](/) supplies rough-terrain crane rental for sites that are not ready for a highway truck crane: graded pads, plant yards, and pick-and-carry work on firm ground. RT cranes serve contractors building across the Samsung corridor and rural Williamson County.",
     sections: [
       {
         heading: "Where RT cranes earn their keep",
@@ -227,14 +229,14 @@ export const services: ContentPage[] = [
         ],
       },
       {
-        heading: "Williamson County RT job scenarios",
+        heading: "Rough-terrain work on unfinished Hutto, Jarrell, and Thrall pads",
         paragraphs: [
           "A Hutto tilt-wall or steel job on a graded pad often keeps an RT inside the building footprint for columns and joists. A Jarrell industrial shell may need an RT because the last stretch of access is still dirt. Thrall and Granger sites east of Taylor add rural ground and overhead lines.",
           "Taylor corridor supplier buildings under construction use RTs for repetitive pad picks, then bring an AT or crawler when a heavier piece has to come from outside the fence. The RT is the pad machine. It is not the highway machine.",
         ],
       },
       {
-        heading: "Pricing drivers for RT rental",
+        heading: "Haul, mats, and weather holds on an RT quote",
         paragraphs: [
           "RT quotes include haul both ways, operated hourly or shift time, and any mats. Soft ground, night work, and a second mobilization after weather delays change the invoice. Planning hourly ranges follow the tonnage class on the pricing guide.",
           "If rain closes pick-and-carry, the crane may still work on outriggers from a matted pad, or the shift may wait. Say whether the schedule can absorb a weather hold.",
@@ -249,6 +251,7 @@ export const services: ContentPage[] = [
         ],
       },
     ],
+    faqHeading: "Rough-terrain crane rental questions",
     faqs: [
       {
         q: "Can a rough-terrain crane drive on public roads to the job?",
@@ -271,6 +274,7 @@ export const services: ContentPage[] = [
       { href: "/fleet/50-ton-crane-rental", label: "50-ton crane rental" },
       { href: "/areas/jarrell-tx", label: "Jarrell TX crane rental" },
       { href: "/services/crawler-crane-rental", label: "Crawler crane rental" },
+      { href: "/services/truss-setting-crane-rental", label: "Truss setting crane rental" },
     ],
   },
   {
@@ -281,7 +285,7 @@ export const services: ContentPage[] = [
     h1: "Crawler Crane Rental for Heavy Taylor and Fab-Corridor Lifts",
     eyebrow: "Services",
     intro:
-      "Crawler crane rental is the heavy-lift answer when capacity, duration, and ground footprint matter more than highway speed. On Taylor industrial pads and fab-corridor projects, crawlers hold chart strength through long picks and repeated cycles.",
+      "[Taylor Crane Rentals](/) quotes crawler crane rental as the heavy-lift answer when capacity, duration, and ground footprint matter more than highway speed. On Taylor industrial pads and fab-corridor projects, crawlers hold chart strength through long picks and repeated cycles.",
     sections: [
       {
         heading: "When to step up to a crawler",
@@ -315,14 +319,14 @@ export const services: ContentPage[] = [
         ],
       },
       {
-        heading: "Taylor and corridor crawler scenarios",
+        heading: "When a crawler stays on a Taylor or corridor pad",
         paragraphs: [
           "A multi-day steel and equipment sequence on a Taylor industrial pad can justify a crawler because the machine stays inside the fence and holds chart through the far picks. A supplier expansion in Hutto or Thrall may use a crawler for tilt-wall and heavy mechanical sets after the pad is prepared.",
           "Round Rock and Pflugerville commercial sites rarely need a crawler unless the pick is unusually heavy or the duration is long. Georgetown industrial parks are more likely candidates when the work stays on one pad.",
         ],
       },
       {
-        heading: "Pricing drivers for crawler rental",
+        heading: "Assembly, haul, and shift time on a crawler invoice",
         paragraphs: [
           "Crawler invoices include haul of components, assembly and disassembly, operated shift time, mats, assist equipment, and lift planning. Hourly or shift rates for heavy machines sit in the upper bands of the pricing guide. Mobilization is a large share of a short rental.",
           "Book crawler work one to three weeks ahead when possible. Emergency crawler assembly is quoted case by case and is often slower than sending an AT if an AT chart can make the pick.",
@@ -337,6 +341,7 @@ export const services: ContentPage[] = [
         ],
       },
     ],
+    faqHeading: "Crawler crane rental questions",
     faqs: [
       {
         q: "How long does crawler assembly take?",
@@ -369,7 +374,7 @@ export const services: ContentPage[] = [
     h1: "Boom Truck Rental in Taylor, TX",
     eyebrow: "Services",
     intro:
-      "Boom truck rental is the practical choice for lighter commercial picks: rooftop units, signs, small steel, and material handling where a full truck crane is more machine than the job needs. Taylor Crane Rentals quotes operated boom trucks across Williamson County.",
+      "[Taylor Crane Rentals](/) quotes boom truck rental as the practical choice for lighter commercial picks: rooftop units, signs, small steel, and material handling where a full truck crane is more machine than the job needs. Operated boom trucks cover Williamson County commercial sites.",
     sections: [
       {
         heading: "Best uses for a boom truck",
@@ -403,7 +408,7 @@ export const services: ContentPage[] = [
         ],
       },
       {
-        heading: "Williamson County boom truck scenarios",
+        heading: "Boom truck setups on Taylor storefronts and Pflugerville retail lots",
         paragraphs: [
           "Taylor storefronts and small commercial roofs are classic boom-truck work when the truck can sit close. Round Rock restaurants and clinics often need more radius. Georgetown square-adjacent buildings add alley limits and overhead lines. Pflugerville retail centers add fire lanes and light poles.",
           "Hutto new construction can use a boom truck for lighter picks once the lot is paved. Unfinished pads may need a different machine. If the pick is light steel rather than HVAC, confirm piece weights and lengths before assuming a boom truck is enough.",
@@ -425,6 +430,7 @@ export const services: ContentPage[] = [
         ],
       },
     ],
+    faqHeading: "Boom truck rental questions",
     faqs: [
       {
         q: "Can a boom truck set an RTU on a two-story building?",
@@ -447,6 +453,8 @@ export const services: ContentPage[] = [
       { href: "/services/hvac-rooftop-unit-lifts", label: "HVAC and RTU lifts" },
       { href: "/fleet/30-ton-crane-rental", label: "30-ton crane rental" },
       { href: "/areas/round-rock-tx", label: "Round Rock crane rental" },
+      { href: "/services/tree-removal-crane-service", label: "Tree removal crane service" },
+      { href: "/services/hot-tub-spa-pool-crane-lifts", label: "Hot tub and spa crane lifts" },
     ],
   },
   {
@@ -457,7 +465,7 @@ export const services: ContentPage[] = [
     h1: "Heavy Rigging and Machinery Moving",
     eyebrow: "Services",
     intro:
-      "Heavy rigging and machinery moving covers the picks that are not just “send a crane.” Taylor Crane Rentals plans the rigging, crew, and crane or jack-and-skate method for industrial equipment across Taylor and the Samsung corridor.",
+      "[Taylor Crane Rentals](/) plans heavy rigging and machinery moving for the picks that are not just “send a crane.” The quote covers rigging, crew, and the crane or jack-and-skate method for industrial equipment across Taylor and the Samsung corridor.",
     sections: [
       {
         heading: "From dock to set point",
@@ -496,14 +504,14 @@ export const services: ContentPage[] = [
         ],
       },
       {
-        heading: "Williamson County machinery-moving scenarios",
+        heading: "Dock-to-pad machinery moves in Taylor plants and Hutto warehouses",
         paragraphs: [
           "A Taylor plant may need a generator swapped at a dock with a hydraulic crane, then skated to the pad. A Hutto warehouse may need a press moved from the trailer to an interior bay where the floor rating limits the equipment. Corridor supplier sites often combine a heavier outdoor crane pick with indoor setting.",
           "Round Rock and Georgetown commercial mechanical rooms can be tight. Pflugerville light industrial buildings often have better dock access. In every case the path is planned before the crane is chosen.",
         ],
       },
       {
-        heading: "Pricing drivers for rigging and machinery moves",
+        heading: "Crew, specialty gear, and lift-plan costs on a machinery move",
         paragraphs: [
           "The invoice can include the crane, riggers, a signal person, specialty gear, indoor skating, overtime, and a lift plan. A rigger or signal person in this market often plans around $85–$125 per hour with a 4-hour minimum. Engineered lift plans often plan around $350–$1,500 depending on complexity.",
           "Unknown weights, missing pick points, and a blocked path are the usual reasons a machinery quote changes on site. Send drawings, photos, and the OEM data when you have them.",
@@ -518,6 +526,7 @@ export const services: ContentPage[] = [
         ],
       },
     ],
+    faqHeading: "Heavy rigging and machinery moving questions",
     faqs: [
       {
         q: "Do you move equipment inside operating plants?",
@@ -540,6 +549,7 @@ export const services: ContentPage[] = [
       { href: "/guides/commercial-lift-plan-checklist", label: "Commercial lift plan checklist" },
       { href: "/services/crawler-crane-rental", label: "Crawler crane rental" },
       { href: "/quote", label: "Request a lift quote" },
+      { href: "/services/shipping-container-placement", label: "Shipping container placement" },
     ],
   },
   {
@@ -550,7 +560,7 @@ export const services: ContentPage[] = [
     h1: "HVAC and Rooftop Unit (RTU) Lifts",
     eyebrow: "Services",
     intro:
-      "HVAC and rooftop unit lifts are daily commercial crane work in Williamson County. Taylor Crane Rentals sizes the boom truck or hydraulic crane from the RTU weight, roof height, and how far the crane must sit from the wall.",
+      "[Taylor Crane Rentals](/) sizes HVAC and rooftop unit lifts as daily commercial crane work in Williamson County. The boom truck or hydraulic crane is chosen from the RTU weight, roof height, and how far the crane must sit from the wall.",
     sections: [
       {
         heading: "What decides the crane on an RTU job",
@@ -584,14 +594,14 @@ export const services: ContentPage[] = [
         ],
       },
       {
-        heading: "Local HVAC lift scenarios",
+        heading: "RTU changeouts from Taylor alleys to Pflugerville grocery roofs",
         paragraphs: [
           "A Taylor restaurant RTU with alley access may be a boom-truck pick if the unit weight and boom fit. A Round Rock clinic with a screened roof and a crane pad across the drive often needs a hydraulic crane. A Pflugerville grocery with multiple units can be one Sunday mobilization if the roof plan is ready.",
           "Industrial HVAC on corridor buildings can be heavier and farther from the wall. Those picks may leave boom-truck class entirely and move to AT capacity.",
         ],
       },
       {
-        heading: "Pricing drivers for RTU crane lifts",
+        heading: "What changes the cost of an HVAC crane day",
         paragraphs: [
           "Boom truck and 30-ton planning rates on this site are the usual starting bands for commercial RTU work. The quote moves with radius, minimum hours, weekend windows, permits, and whether a second setup point is required.",
           "Send weight, dimensions, roof height, city, date, and a photo. Dispatch will say if the pick needs a larger crane before anyone rolls.",
@@ -606,6 +616,7 @@ export const services: ContentPage[] = [
         ],
       },
     ],
+    faqHeading: "HVAC and RTU lift questions",
     faqs: [
       {
         q: "What do you need to quote an RTU lift?",
@@ -640,7 +651,7 @@ export const services: ContentPage[] = [
     h1: "Structural Steel Erection Crane Service",
     eyebrow: "Services",
     intro:
-      "Structural steel erection needs a crane that can hold capacity through the sequence, not just the heaviest piece. Taylor Crane Rentals supports steel contractors in Taylor and Williamson County with operated cranes, rigging crews, and lift planning.",
+      "[Taylor Crane Rentals](/) supports structural steel erection with a crane that can hold capacity through the sequence, not just the heaviest piece. Steel contractors in Taylor and Williamson County get operated cranes, rigging crews, and lift planning. Roof truss packages are quoted on the [truss setting crane rental](/services/truss-setting-crane-rental) page.",
     sections: [
       {
         heading: "Sequencing the steel package",
@@ -674,14 +685,14 @@ export const services: ContentPage[] = [
         ],
       },
       {
-        heading: "Williamson County steel scenarios",
+        heading: "Steel sequences on Taylor warehouses and Jarrell industrial shells",
         paragraphs: [
           "A Taylor warehouse shell may use a 50-ton or 100-ton crane depending on bay width and girder weight. A Hutto retail steel package on a dirt pad often wants an RT for the duration. A Round Rock urban steel job may need a hydraulic or AT crane with a street or alley plan.",
           "Jarrell and Georgetown industrial buildings add wind exposure. Corridor supplier buildings can mix steel with equipment sets, which may step the crane class up even if the steel alone looked modest.",
         ],
       },
       {
-        heading: "Pricing drivers for steel crane rental",
+        heading: "Shift time, weather holds, and multi-day steel crane cost",
         paragraphs: [
           "Steel invoices follow shift time, crane class, whether the machine stays on site, riggers, mats, and weather holds. Multi-day work is usually more economical than tearing down every night, if the site can secure the crane.",
           "Book steel cranes early. One to three weeks is a common planning window for larger packages. Send drawings, the start date, and whether the crane must stay on site.",
@@ -696,6 +707,7 @@ export const services: ContentPage[] = [
         ],
       },
     ],
+    faqHeading: "Structural steel crane questions",
     faqs: [
       {
         q: "Do you provide a crane and operator for the steel erector’s crew?",
@@ -718,6 +730,7 @@ export const services: ContentPage[] = [
       { href: "/fleet/100-ton-crane-rental", label: "100-ton crane rental" },
       { href: "/services/rough-terrain-crane-rental", label: "Rough-terrain crane rental" },
       { href: "/guides/osha-nccco-crane-requirements-texas", label: "OSHA and NCCCO guide" },
+      { href: "/services/truss-setting-crane-rental", label: "Truss setting crane rental" },
     ],
   },
   {
@@ -728,7 +741,7 @@ export const services: ContentPage[] = [
     h1: "Modular and Tilt-Wall Panel Erection",
     eyebrow: "Services",
     intro:
-      "Tilt-wall and modular panel erection is radius-sensitive, high-consequence crane work. Taylor Crane Rentals plans panel picks for commercial and industrial buildings across the Williamson County corridor, including engineered lift plans when the panels and site demand them.",
+      "[Taylor Crane Rentals](/) plans tilt-wall and modular panel erection as radius-sensitive, high-consequence crane work. Panel picks for commercial and industrial buildings across the Williamson County corridor include engineered lift plans when the panels and site demand them.",
     sections: [
       {
         heading: "Panel weight is not the whole story",
@@ -762,14 +775,14 @@ export const services: ContentPage[] = [
         ],
       },
       {
-        heading: "Williamson County tilt-wall and modular scenarios",
+        heading: "Tilt-wall shells in Taylor and Hutto, modular sets in Round Rock",
         paragraphs: [
           "Taylor and Hutto industrial shells frequently use tilt-wall. The crane class often lands in the 100-ton to 150-ton range once radius and panel height are known. Jarrell sites add wind. Corridor supplier buildings may combine tilt-wall with later equipment sets.",
           "Modular classroom, office, or equipment enclosures in Round Rock, Georgetown, and Pflugerville need the same radius review even when the modules look lighter than tilt-wall panels. Overhead lines and occupied neighbors raise the planning bar.",
         ],
       },
       {
-        heading: "Pricing drivers for panel erection",
+        heading: "Shift rates, mats, and weather risk on panel days",
         paragraphs: [
           "Panel jobs are usually shift work on a larger crane, plus mats, rigging hardware, and an engineered lift plan when required. Weather holds are a real cost risk. Book early enough to confirm the crane, the plan, and the panel schedule.",
           "Send the panel schedule, site plan, and start date. A planning quote without panel weights is only a range.",
@@ -784,6 +797,7 @@ export const services: ContentPage[] = [
         ],
       },
     ],
+    faqHeading: "Tilt-wall and modular panel questions",
     faqs: [
       {
         q: "Do tilt-wall picks need an engineered lift plan?",
@@ -816,7 +830,7 @@ export const services: ContentPage[] = [
     h1: "24/7 Emergency Crane Service",
     eyebrow: "Services",
     intro:
-      "Emergency crane service is for the call that cannot wait for Monday: storm damage, a failed piece of equipment, a blocked dock, or plant downtime on the Samsung corridor. Taylor Crane Rentals dispatches 24/7 across Williamson County when a crane and crew are available.",
+      "[Taylor Crane Rentals](/) dispatches emergency crane service for the call that cannot wait for Monday: storm damage, a failed piece of equipment, a blocked dock, or plant downtime on the Samsung corridor. 24/7 coverage runs across Williamson County when a crane and crew are available.",
     sections: [
       {
         heading: "How emergency dispatch works",
@@ -850,7 +864,7 @@ export const services: ContentPage[] = [
         ],
       },
       {
-        heading: "Williamson County emergency scenarios",
+        heading: "Night recoveries on Taylor docks and Round Rock retail roofs",
         paragraphs: [
           "A Taylor plant with a failed dock lift may need a night hydraulic crane to clear the bay. A Round Rock retail roof after a storm may need an early boom truck or 30-ton crane once the property is safe to enter. A Hutto or corridor supplier with a down process skid may need AT capacity and a morning gate window.",
           "Pflugerville and Georgetown commercial sites often call after hours because the building is occupied by day. Thrall and Granger recoveries add rural access and overhead lines. In every case, call with the address first.",
@@ -872,6 +886,7 @@ export const services: ContentPage[] = [
         ],
       },
     ],
+    faqHeading: "Emergency crane service questions",
     faqs: [
       {
         q: "Is emergency crane service available nights and weekends?",
@@ -894,6 +909,468 @@ export const services: ContentPage[] = [
       { href: "/quote", label: "Request a lift quote" },
       { href: "/areas/taylor-tx", label: "Taylor TX crane rental" },
       { href: "/services/heavy-rigging-machinery-moving", label: "Heavy rigging" },
+      { href: "/services/tree-removal-crane-service", label: "Tree removal crane service" },
+    ],
+  },
+  {
+    slug: "tree-removal-crane-service",
+    title: "Tree Removal Crane Service Taylor TX",
+    description:
+      "Crane rental for tree removal in Taylor, Hutto, and Round Rock. Sectional picks over houses, boom truck reach, and storm-damaged tree support for tree crews and property owners.",
+    h1: "Tree Removal Crane Service in Taylor and Williamson County",
+    eyebrow: "Services",
+    intro:
+      "[Taylor Crane Rentals](/) provides tree removal crane service for tree crews, property owners, and commercial sites that need a controlled pick instead of a drop zone. Climbing and cutting stay with the tree crew. Dispatch sizes a boom truck or hydraulic crane from piece weight, reach over the roof, and the yard the outriggers can occupy.",
+    sections: [
+      {
+        heading: "Why large or hazardous trees need a crane",
+        paragraphs: [
+          "A mature oak, pecan, or cedar elm beside a Taylor house often cannot be dropped in one piece. The canopy hangs over the roof, a pool, a fence, or a neighbor’s lot. The crane takes the weight so a cut section does not swing into glass, a condenser, or a power drop.",
+          "Hazardous trees raise the same problem with less margin. Dead wood, split crotches, and storm-loaded limbs can fail while a climber is in the tree. A crane holds the piece while the cut is finished, then flies it to a chipper or trailer.",
+        ],
+        subsections: [
+          {
+            heading: "Sectional removal over houses, fences, and pools",
+            paragraphs: [
+              "Sectional removal means the tree comes down in planned pieces. Each piece has a weight, a pick point, and a landing zone. The crane sits where the boom can reach the canopy and still set the piece on the drive, the street side, or a trailer. Fences and pools shrink that landing zone.",
+              "Over-the-house picks need roof clearance and a swing path that misses chimneys, satellite dishes, and service drops. If the only setup is the street, say so, because a city occupancy question may follow.",
+            ],
+          },
+          {
+            heading: "Crane vs. climbing when the tree is dead or storm-damaged",
+            paragraphs: [
+              "A live tree with a sound trunk can often be climbed and rigged in smaller pieces. A dead or storm-damaged tree may not hold a climber or a rigging point. In that case the crane takes weight off the stem before anyone commits to a cut. Dispatch still needs to know if the tree is leaning on a structure.",
+              "If the stem is cracked through, if roots have lifted, or if the tree is hung in another tree, the first step is assessment. The quote will say when a larger crane or a different setup is required.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Which crane fits a tree job",
+        paragraphs: [
+          "Tree work is a radius and piece-weight problem. A short backyard pick is a different chart from a 70-foot reach over a two-story roof. Send the estimated piece weight, the distance from the crane pad to the farthest limb, and the hook height over the roof.",
+        ],
+        subsections: [
+          {
+            heading: "Boom truck and 30-ton picks in tight yards",
+            paragraphs: [
+              "A [boom truck](/services/boom-truck-rental) or 30-ton class crane fits many residential tree jobs when the machine can sit in the drive or on the street close to the tree. Tight Hutto and Taylor lots often have a narrow gate, a septic field, or a neighbor fence that decides the pad.",
+            ],
+          },
+          {
+            heading: "Longer reach over a roof or across a lot",
+            paragraphs: [
+              "When the crane must sit across a yard, behind a pool, or on the far side of a commercial building, boom length and radius grow. That is when a 30-ton or 50-ton hydraulic crane is the usual step-up. See [30-ton crane rental](/fleet/30-ton-crane-rental) and [50-ton crane rental](/fleet/50-ton-crane-rental).",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Access for residential and commercial lots in Taylor, Hutto, and Round Rock",
+        paragraphs: [
+          "Residential tree jobs in Taylor, Hutto, and Round Rock often hinge on access. The machine has to arrive, set outriggers, and leave without tearing a lawn or blocking a fire lane. Commercial lots add parked cars and property-manager windows.",
+        ],
+        subsections: [
+          {
+            heading: "Gate width, overhead lines, and outrigger space",
+            paragraphs: [
+              "Measure the gate, the drive width, and the overhead lines on the setup side. A crane that cannot enter the yard works from the street if the city and the chart allow it. OSHA clearance still applies. If the boom can enter the minimum approach, the lift is redesigned or the utility is coordinated.",
+            ],
+          },
+          {
+            heading: "Ground protection for lawns and driveways",
+            paragraphs: [
+              "Outriggers concentrate load. Timber mats or plates protect lawns, irrigation, and older driveways. After rain, Williamson County clay can rut even under a boom truck. Tell dispatch about septic lids and recently sodded yards so mats are on the quote.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Storm-damaged trees and emergency dispatch",
+        paragraphs: [
+          "Storm calls add wet ground, hanging limbs, and possible downed lines. [Emergency crane service](/services/emergency-crane-service) is available 24/7 when a crane and crew are on the board. The first call should include the address, whether the tree is on a structure, and whether anyone can authorize the emergency rate. Assessment comes first when lines are down or a house is unstable.",
+        ],
+      },
+      {
+        heading: "What a tree removal crane costs",
+        paragraphs: [
+          "Tree crane cost follows crane class, hours, mobilization, mats, and whether the window is a weekday or a storm night. Operated boom truck work in this market often plans around $155–$220 per hour. 30-ton class work often plans around $175–$230 per hour. These are planning ranges, not a bid. The [Taylor TX pricing guide](/guides/taylor-tx-crane-rental-pricing) lists the full table. A short residential sectional pick is a different invoice from a commercial lot with street occupancy, mats, and a 50-ton crane.",
+        ],
+      },
+      {
+        heading: "What to send before booking a tree lift",
+        paragraphs: [
+          "Send the city, photos of the tree from the street and the yard, the proposed crane pad, gate width, overhead lines, and whether the tree crew will be on site. Estimate the largest piece if you can. Use the [free lift quote form](/quote) or call dispatch. Taylor Crane Rentals quotes the crane, operator, and setup. Climbing and cutting stay with the tree crew.",
+        ],
+      },
+    ],
+    faqHeading: "Tree removal crane questions",
+    faqs: [
+      {
+        q: "Do you provide arborist or tree-cutting services?",
+        a: "Taylor Crane Rentals supplies the crane and operator that support a tree crew or property owner. Climbing, cutting, and arborist work stay with the tree service.",
+      },
+      {
+        q: "Can a boom truck handle crane rental for tree removal?",
+        a: "Often yes, when piece weight and radius fit the chart and the truck can sit close to the tree. Longer reach over a roof usually steps up to a 30-ton or 50-ton crane.",
+      },
+      {
+        q: "What does crane rental for tree removal cost?",
+        a: "Cost follows crane class, hours, mobilization, and mats. Boom truck and 30-ton planning ranges are on the pricing guide. The written quote is the bid for your pick.",
+      },
+      {
+        q: "Can you crane a storm-damaged tree after hours?",
+        a: "Yes, when a crane and crew are available and the site is safe to enter. Downed lines, unknown weights, and trees on structures are assessed before the pick.",
+      },
+      {
+        q: "What photos help a tree crane quote?",
+        a: "Street side, backyard, gate, overhead lines, and the proposed outrigger pad. Note pools, fences, and whether the crane must occupy the street.",
+      },
+    ],
+    related: [
+      { href: "/services/boom-truck-rental", label: "Boom truck rental" },
+      { href: "/services/emergency-crane-service", label: "Emergency crane service" },
+      { href: "/fleet/30-ton-crane-rental", label: "30-ton crane rental" },
+      { href: "/guides/taylor-tx-crane-rental-pricing", label: "Taylor pricing guide" },
+      { href: "/areas/hutto-tx", label: "Hutto crane rental" },
+      { href: "/quote", label: "Request a tree lift quote" },
+    ],
+  },
+  {
+    slug: "truss-setting-crane-rental",
+    title: "Truss Setting Crane Rental Taylor TX",
+    description:
+      "Crane rental for trusses and roof truss lifts for Taylor-area builders. Boom truck and 30- to 50-ton picks, wind limits, and new-pad access in Williamson County.",
+    h1: "Truss Setting Crane Rental for Taylor-Area Builders",
+    eyebrow: "Services",
+    intro:
+      "[Taylor Crane Rentals](/) quotes truss setting crane rental for framers and builders setting roof trusses on houses, shops, and light-commercial roofs around Taylor, Hutto, and Jarrell. Truss picks are long, light, and wind-sensitive. They are not the same job as [structural steel erection](/services/structural-steel-erection), which stays focused on columns, girders, and joists.",
+    sections: [
+      {
+        heading: "How truss picks differ from steel picks",
+        paragraphs: [
+          "A roof truss is usually lighter than a steel girder of similar length, but it is more flexible and easier to damage. The pick points, spreader, and tag lines matter as much as the crane chart. Steel erection can often tolerate a slower, heavier sequence. Truss setting is a production rhythm: shake-out, pick, land, brace, repeat.",
+          "The steel page on this site covers structural packages. This page covers wood and light-gauge roof trusses. If the building mixes steel frames with a truss roof, say so on the quote so the crane class and the day plan cover both.",
+        ],
+        subsections: [
+          {
+            heading: "Long, light, flexible loads and spreader bars",
+            paragraphs: [
+              "Common residential trusses can span 30 to 60 feet or more and still weigh only a few hundred to a couple thousand pounds. Length, not weight, drives the rigging. A spreader bar keeps sling angles from crushing the chords. Tag lines control swing over the slab. Do not field-rig a truss from unmarked panel points.",
+              "Send the truss schedule or the longest and heaviest pieces. Gable ends, piggybacks, and girder trusses change the pick. A crane that looks generous for a common truss can be tight once the crane sits back from the slab and the boom is out over the far wall.",
+            ],
+          },
+          {
+            heading: "Wind limits on truss days",
+            paragraphs: [
+              "Trusses present a large sail area. Wind that is acceptable for a compact steel pick can stop a truss day. Open Jarrell and north-county pads see more wind than a sheltered Taylor street. The operator and the framing crew follow the crane chart and the truss manufacturer’s handling notes. The day waits rather than flying a truss outside those limits.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Crane choice for residential and light-commercial trusses",
+        paragraphs: [
+          "Most Taylor-area truss days land on a boom truck or a 30-ton to 50-ton hydraulic crane. The choice is setback, roof height, and whether the crane can sit on the street or must stay on the pad. Nameplate tonnage is not capacity at radius.",
+        ],
+        subsections: [
+          {
+            heading: "Boom truck for short setbacks",
+            paragraphs: [
+              "A [boom truck](/services/boom-truck-rental) fits many house pads when the truck can sit close to the slab and the trusses are standard residential spans. Tight subdivision streets, parked trades, and overhead service lines still need a look. If the truck must occupy the street, ask about a city permit during quoting.",
+            ],
+          },
+          {
+            heading: "30- to 50-ton when the crane sits back from the slab",
+            paragraphs: [
+              "When the crane sits across the pad, behind a spoil pile, or on the only firm caliche, radius grows. A [30-ton crane](/fleet/30-ton-crane-rental) or [50-ton crane](/fleet/50-ton-crane-rental) is the usual step-up. Light-commercial trusses with longer spans and taller walls also push the chart. Send wall height and the farthest set point, not just the truss weight.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Setting sequences for subdivisions and commercial roofs around Hutto, Jarrell, and Taylor",
+        paragraphs: [
+          "Subdivision truss days around Hutto and Jarrell often stack several houses or a full street of starts. One mobilization can cover more than one slab if the crane can travel or reset between pads and the ground stays firm. Taylor infill lots are tighter and more often a single-house setup.",
+          "Light-commercial roofs add parapets, neighboring buildings, and delivery windows. The crane still has to reach the far ridge. Laydown for the truss truck belongs on the plan so the boom is not swinging over a blocked street. See [Hutto crane rental](/areas/hutto-tx) and [Jarrell crane rental](/areas/jarrell-tx) for local pad notes.",
+        ],
+      },
+      {
+        heading: "Site access on new pads: caliche, mud, and mats",
+        paragraphs: [
+          "New pads are rarely finished when trusses arrive. Caliche can look firm and still pump after rain. Mud on the only approach can stop a highway truck crane even if the slab itself is fine. A [rough-terrain crane](/services/rough-terrain-crane-rental) is the better arrival when the last stretch is dirt. Mats may still be required under outriggers.",
+          "Tell dispatch whether the crane will set up on the street, the drive, or the pad, and whether rain is in the forecast. A truss day that waits on weather is cheaper than a crane buried on a wet Hutto lot.",
+        ],
+      },
+      {
+        heading: "What changes the price of a truss setting day",
+        paragraphs: [
+          "Truss crane cost follows crane class, hours, mobilization, and how many resets the sequence needs. Boom truck and 30-ton planning ranges on the [pricing guide](/guides/taylor-tx-crane-rental-pricing) are the usual starting bands. Multi-house days, Sunday windows, mats, and a step-up to 50-ton change the invoice.",
+          "Book with enough lead time for the truss delivery and the crane. Same-week boom truck windows are often possible. Larger hydraulic cranes need more notice when the board is full.",
+        ],
+      },
+      {
+        heading: "Truss lift checklist for framers",
+        paragraphs: [
+          "Confirm the longest span, the heaviest girder truss, wall height, and the crane pad. Mark overhead lines and the truss-truck unload spot. Say whether the crane stays for one house or a street of starts. Send photos of the slab, the approach, and the street.",
+          "The framing crew braces and lands the trusses. The operator works the chart. Keep other trades out of the swing path. Use the [quote form](/quote) with city, date, and photos, or call dispatch.",
+        ],
+      },
+    ],
+    faqHeading: "Truss crane rental questions",
+    faqs: [
+      {
+        q: "Is truss setting the same as structural steel crane work?",
+        a: "No. This page covers roof truss lifts. Structural steel erection stays on the steel page. Cross-link both if the building uses steel frames and a truss roof.",
+      },
+      {
+        q: "What size crane is typical for residential roof trusses?",
+        a: "A boom truck covers many short-setback house pads. A 30-ton or 50-ton crane is common when the crane sits back from the slab or the spans and wall height grow.",
+      },
+      {
+        q: "Do wind limits stop a truss crane day?",
+        a: "Yes. Trusses catch wind. If wind exceeds the crane or handling limit, the pick waits rather than flying a truss outside the chart.",
+      },
+      {
+        q: "Can you set trusses on a muddy new pad?",
+        a: "Only if the approach and pad can take the crane. Soft clay may need mats or a rough-terrain crane. Send ground notes with the quote.",
+      },
+      {
+        q: "What should a framer send to quote a truss crane?",
+        a: "City, date, longest and heaviest trusses, wall height, crane pad, overhead lines, and photos of the slab and approach.",
+      },
+    ],
+    related: [
+      { href: "/services/structural-steel-erection", label: "Structural steel erection" },
+      { href: "/services/boom-truck-rental", label: "Boom truck rental" },
+      { href: "/services/rough-terrain-crane-rental", label: "Rough-terrain crane rental" },
+      { href: "/fleet/50-ton-crane-rental", label: "50-ton crane rental" },
+      { href: "/areas/jarrell-tx", label: "Jarrell crane rental" },
+      { href: "/quote", label: "Request a truss lift quote" },
+    ],
+  },
+  {
+    slug: "hot-tub-spa-pool-crane-lifts",
+    title: "Hot Tub and Spa Crane Lifts Taylor TX",
+    description:
+      "Crane rental for hot tub, spa, and pool lifts over houses in Round Rock, Georgetown, Pflugerville, and Hutto. Reach, weight, HOA access, and quote checklist.",
+    h1: "Hot Tub, Spa, and Pool Crane Lifts Over Houses",
+    eyebrow: "Services",
+    intro:
+      "[Taylor Crane Rentals](/) plans hot tub, spa, and pool crane lifts when a backyard shell cannot pass through a gate or a side yard. Over-the-house picks are radius jobs: the crane sits on the street or drive, clears the roof, and lands the spa in the only open pad. Dispatch sizes the crane from empty or filled weight, roof height, and setback.",
+    sections: [
+      {
+        heading: "When a backyard hot tub or spa needs a crane",
+        paragraphs: [
+          "Many spas can be dollied through a wide gate. A crane enters the plan when the gate is too narrow, the side yard is blocked by AC equipment, or the house is two stories with no path around. Swim spas and fiberglass pool shells are longer and heavier than a typical portable tub, so they more often need an over-the-house pick.",
+        ],
+        subsections: [
+          {
+            heading: "Fenced yards, narrow side gates, and two-story homes",
+            paragraphs: [
+              "Round Rock, Georgetown, Pflugerville, and Hutto neighborhoods often have 4- to 6-foot side gates, privacy fences, and equipment pads that block a dolly path. A two-story roof adds boom. The crane still needs a street or drive setup with room for outriggers. If the only pad is the neighbor’s drive, that permission belongs on the quote.",
+            ],
+          },
+          {
+            heading: "Swim spas and fiberglass pool shells",
+            paragraphs: [
+              "Swim spas are long, and fiberglass pool shells are bulky even when empty. Length changes the rigging and the swing path over the roof. Send the manufacturer’s dry weight and dimensions. A shell that looks movable on a trailer can still need a crane once it has to clear a ridge and land inside a fenced yard.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Planning a lift over a house",
+        paragraphs: [
+          "The pick path is street or drive, up and over the roof, then down into the backyard landing zone. Chimneys, ridges, satellite dishes, and service drops sit on that path. The landing zone needs room for the shell and the crew, not just the footprint of the spa.",
+        ],
+        subsections: [
+          {
+            heading: "Reach, roof clearance, and landing zone",
+            paragraphs: [
+              "Measure from the proposed crane pad to the backyard set point, then add roof height and a clearance margin. A boom truck can cover some single-story, short-setback jobs. Longer reach over a two-story house usually steps up. Photos from the street and from the backyard tell dispatch more than a city name.",
+            ],
+          },
+          {
+            heading: "Rigging a filled vs. empty shell (weight)",
+            paragraphs: [
+              "Quote the lift from the empty shipping weight unless the spa is already filled. Water weight changes everything. A filled hot tub can weigh several times the dry shell. Do not plan a filled pick unless the manufacturer allows it and the weight is known. Rigging and a spreader add more. Soft slings must protect the acrylic or fiberglass.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Crane size for over-the-house residential lifts",
+        paragraphs: [
+          "Hot tub crane service is usually a boom truck, 30-ton, or 50-ton conversation. The deciding numbers are weight, roof height, and how far the crane must sit from the wall. A [boom truck](/services/boom-truck-rental) fits some short-radius spa picks. A [50-ton crane](/fleet/50-ton-crane-rental) shows up when the crane sits across the street or the house is taller. Nameplate tonnage is not capacity at radius.",
+          "If the chart is close, quote the larger crane. A spa that swings into a gutter costs more than the step-up. See the [tonnage and reach selector](/guides/crane-tonnage-reach-selector) as a planning aid, then confirm against the chart.",
+        ],
+      },
+      {
+        heading: "Neighborhood access in Round Rock, Georgetown, Pflugerville, and Hutto",
+        paragraphs: [
+          "These cities add HOA rules, parked cars, and street setups. Taylor and Hutto lots are sometimes more open, but fences and overhead lines still decide the pad. See [Round Rock](/areas/round-rock-tx), [Georgetown](/areas/georgetown-tx), [Pflugerville](/areas/pflugerville-tx), and [Hutto](/areas/hutto-tx) for local access notes.",
+        ],
+        subsections: [
+          {
+            heading: "Street setups, HOA rules, and permits",
+            paragraphs: [
+              "If the crane or outriggers occupy a street, sidewalk, or lane, a city permit may be required. HOAs may limit work hours, trailer parking, or street occupancy even when the city does not. Send the HOA rules with the quote. Sunday windows are possible at overtime rates when a crew is on the board.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What a hot tub crane lift costs",
+        paragraphs: [
+          "A residential over-the-house spa pick is usually a short mobilization with a minimum-hour charge, plus mats if the drive or lawn needs protection. Boom truck and 30-ton planning ranges on the [pricing guide](/guides/taylor-tx-crane-rental-pricing) are the usual starting bands. Street permits, a 50-ton step-up, and weekend windows change the total. These figures are estimates, not a bid.",
+        ],
+      },
+      {
+        heading: "What to send: photos of the street side, backyard, and obstacles",
+        paragraphs: [
+          "Send dry weight, dimensions, city, date, and photos of the street side, the backyard landing zone, the roof obstacles, and the side gate. Say whether the spa is empty. Note HOA or permit constraints. Use the [quote form](/quote) or call dispatch.",
+          "The crane crew flies and lands the shell. The spa dealer or owner still handles electrical, pad, and fill. Keep people out of the swing path over the house and yard.",
+        ],
+      },
+    ],
+    faqHeading: "Hot tub and spa crane questions",
+    faqs: [
+      {
+        q: "Can a crane lift a hot tub over a house?",
+        a: "Yes, when weight, roof height, and radius fit the chart and the crane has a legal setup. Send photos of the street side and backyard with the quote.",
+      },
+      {
+        q: "Should the spa be empty for the lift?",
+        a: "Yes, unless the manufacturer allows a filled pick and the filled weight is known. Water weight can multiply the load.",
+      },
+      {
+        q: "What size crane lifts a swim spa or fiberglass pool shell?",
+        a: "It depends on dry weight, length, roof height, and setback. A boom truck covers some short picks. Longer over-the-house reaches often need a 30-ton or 50-ton crane.",
+      },
+      {
+        q: "Do neighborhood hot tub crane lifts need a permit?",
+        a: "Often yes if the crane occupies a street or sidewalk. HOA rules can add hour and parking limits even on a private-drive setup.",
+      },
+      {
+        q: "What does a hot tub crane lift cost?",
+        a: "Most residential spa picks plan as a minimum-hour operated rental plus mobilization. Planning ranges are on the Taylor pricing guide. The written quote is the bid.",
+      },
+    ],
+    related: [
+      { href: "/services/boom-truck-rental", label: "Boom truck rental" },
+      { href: "/fleet/50-ton-crane-rental", label: "50-ton crane rental" },
+      { href: "/areas/round-rock-tx", label: "Round Rock crane rental" },
+      { href: "/areas/pflugerville-tx", label: "Pflugerville crane rental" },
+      { href: "/guides/taylor-tx-crane-rental-pricing", label: "Taylor pricing guide" },
+      { href: "/quote", label: "Request a spa lift quote" },
+    ],
+  },
+  {
+    slug: "shipping-container-placement",
+    title: "Shipping Container Crane Placement Taylor TX",
+    description:
+      "Crane rental for shipping container placement in Taylor, Thrall, and Granger. 20-ft and 40-ft weights, tilt-bed limits, pads, piers, and jobsite sets.",
+    h1: "Shipping Container Placement with a Crane",
+    eyebrow: "Services",
+    intro:
+      "[Taylor Crane Rentals](/) quotes shipping container placement when a tilt-bed truck cannot drop the box where it needs to sit. Behind a building, over a fence, on piers, or on a stacked layout, the crane lifts the container off the trailer and sets it on the pad. Dispatch sizes the crane from container length, empty or loaded weight, and radius.",
+    sections: [
+      {
+        heading: "Crane vs. tilt-bed delivery for container placement",
+        paragraphs: [
+          "A tilt-bed or specialized container trailer can place many boxes on a straight, firm drive. The crane is the right tool when the drop spot is not on that path. Farm shops, commercial yards, and jobsites around Taylor often need the container behind a fence, beside a building, or on a pad the truck cannot reach.",
+        ],
+        subsections: [
+          {
+            heading: "When the drop spot is behind a building, fence, or slope",
+            paragraphs: [
+              "If the trailer cannot back to the pad, the crane picks the container from the truck and flies it to the set point. Fences, slopes, septic fields, and overhead lines decide where the crane sits. Send photos of the trailer approach and the final pad. A tilt-bed drop that looks simple from the road can still need a crane once the last 40 feet are blocked.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Container weights and crane size",
+        paragraphs: [
+          "Empty container weight is only the start. A loaded box, a modified office, or a container with equipment inside can weigh several times the tare. Radius from the crane to the trailer and again to the pad decides chart capacity. Nameplate tonnage is not the working number.",
+        ],
+        subsections: [
+          {
+            heading: "20-ft vs 40-ft containers, empty vs loaded",
+            paragraphs: [
+              "A 20-ft empty container is a different pick from a 40-ft high-cube, and both change again if they arrive loaded. Send the CSC plate or the shipper’s weight if you have it. Length also drives rigging and swing. Corner castings are the pick points. Do not field-rig a container from unmarked rails.",
+              "A boom truck can cover some empty 20-ft sets at short radius. Loaded 40-ft boxes and longer setbacks step up to a 30-ton, 50-ton, or larger crane. See [30-ton crane rental](/fleet/30-ton-crane-rental) and [50-ton crane rental](/fleet/50-ton-crane-rental).",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Setting containers on pads, piers, and stacked layouts",
+        paragraphs: [
+          "The set point has to take the corner loads. A gravel pad, concrete piers, or a prepared slab should be ready before the crane arrives. Stacked layouts need a level first box and a plan for the second pick. The crane holds the upper container while the crew aligns corner castings.",
+        ],
+        subsections: [
+          {
+            heading: "Modified containers, offices, and equipment enclosures",
+            paragraphs: [
+              "Modified containers with doors, windows, HVAC, or interior equipment often have a different center of gravity than a stock box. Send photos and any modification notes. Equipment enclosures may also need [heavy rigging](/services/heavy-rigging-machinery-moving) if machinery is already inside.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Commercial, farm, and jobsite container sets around Taylor, Thrall, and Granger",
+        paragraphs: [
+          "Taylor commercial yards often have paved approaches and overhead lines along the street. Farm and ranch sites toward [Thrall and Granger](/areas/thrall-granger-tx) add caliche drives, rural power lines, and soft shoulders after rain. Jobsite containers need a pad that will still be reachable when other trades arrive.",
+          "Rural setups may want a [rough-terrain crane](/services/rough-terrain-crane-rental) if the last stretch is dirt. Mats protect both the crane and the drive. Tell dispatch about gate width and whether the trailer can stage on the county road or must enter the property.",
+        ],
+      },
+      {
+        heading: "How container placement quotes are built",
+        paragraphs: [
+          "Container crane cost follows weight, radius, crane class, mobilization, and whether the box is empty or loaded. Planning hourly ranges are on the [Taylor TX pricing guide](/guides/taylor-tx-crane-rental-pricing). A short empty 20-ft set is a different invoice from a loaded 40-ft pick on a rural pad with mats and a longer travel from Taylor.",
+          "Send length, weight, photos, city, and date on the [quote form](/quote). Dispatch will say if the pick needs a larger crane before the trailer is scheduled.",
+        ],
+      },
+      {
+        heading: "What to send before a container crane is booked",
+        paragraphs: [
+          "A useful container quote starts with length, empty or loaded weight, and photos of both the trailer approach and the final pad. Note overhead lines, gate width, slope, and whether the box is modified. Say if the trailer can stage on the street or county road, or if it must enter the property. Pier layouts and stacked sets need the pier plan or the first-box location.",
+          "Taylor commercial yards, Thrall farm shops, and Granger rural pads all use the same rule: the crane is sized from weight and radius, then checked against the ground. If the chart is close, quote the larger crane. Use the [free lift quote form](/quote) or call dispatch. Email drawings or site photos to dispatch@taylorcranerentals.com when you already have them.",
+        ],
+      },
+    ],
+    faqHeading: "Container lift questions",
+    faqs: [
+      {
+        q: "When do I need a crane instead of tilt-bed container delivery?",
+        a: "When the drop spot is behind a building, fence, or slope, or when the trailer cannot reach the pad. The crane lifts the container from the truck and sets it.",
+      },
+      {
+        q: "Can a crane lift a loaded shipping container?",
+        a: "Yes, if the loaded weight is known and the chart covers the radius. Loaded boxes often need a larger crane than an empty 20-ft set.",
+      },
+      {
+        q: "Do you set containers on piers or in a stacked layout?",
+        a: "Yes, when the piers or pad are ready and the corner castings can be aligned. Stacked sets need a level first container and a planned second pick.",
+      },
+      {
+        q: "What crane size is typical for a 40-ft container?",
+        a: "It depends on empty or loaded weight and radius. Short empty picks may fit a smaller crane. Loaded 40-ft boxes and longer setbacks step up.",
+      },
+      {
+        q: "What should I send to quote shipping container placement?",
+        a: "Container length, empty or loaded weight, photos of the trailer approach and pad, city, overhead lines, and the preferred date.",
+      },
+    ],
+    related: [
+      { href: "/services/heavy-rigging-machinery-moving", label: "Heavy rigging" },
+      { href: "/services/rough-terrain-crane-rental", label: "Rough-terrain crane rental" },
+      { href: "/areas/thrall-granger-tx", label: "Thrall and Granger crane rental" },
+      { href: "/fleet/50-ton-crane-rental", label: "50-ton crane rental" },
+      { href: "/guides/taylor-tx-crane-rental-pricing", label: "Taylor pricing guide" },
+      { href: "/quote", label: "Request a container lift quote" },
     ],
   },
 ];

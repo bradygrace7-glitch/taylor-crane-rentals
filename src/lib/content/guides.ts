@@ -9,7 +9,7 @@ export const guides: ContentPage[] = [
     h1: "Taylor TX Crane Rental Pricing and Cost Guide",
     eyebrow: "Buyer guide",
     intro:
-      "Crane rental in Taylor is usually an hourly operated rate plus mobilization, not a single sticker price. Use these Williamson County planning ranges to budget, then request a job-specific quote. Figures reflect recent Texas published rate sheets and typical market adders; they are estimates, not a bid.",
+      "[Taylor Crane Rentals](/) publishes this pricing guide because crane rental in Taylor is usually an hourly operated rate plus mobilization, not a single sticker price. Use these Williamson County planning ranges to budget, then request a job-specific quote. Figures reflect recent Texas published rate sheets and typical market adders; they are estimates, not a bid.",
     sections: [
       {
         heading: "Operated hourly planning ranges",
@@ -32,6 +32,7 @@ export const guides: ContentPage[] = [
         ],
       },
     ],
+    faqHeading: "Taylor crane pricing questions",
     faqs: [
       {
         q: "Why is my quote higher than the hourly range?",
@@ -52,7 +53,7 @@ export const guides: ContentPage[] = [
     h1: "Crane Tonnage and Reach Selector",
     eyebrow: "Buyer guide",
     intro:
-      "Crane tonnage is a nameplate, not a promise at your radius. This selector estimates a starting crane class from load weight, pick radius, and lift height. It is a planning aid for Taylor-area quotes. It is not a load chart and not an engineered lift plan.",
+      "[Taylor Crane Rentals](/) built this selector because crane tonnage is a nameplate, not a promise at your radius. It estimates a starting crane class from load weight, pick radius, and lift height. It is a planning aid for Taylor-area quotes. It is not a load chart and not an engineered lift plan.",
     sections: [
       {
         heading: "How to use the estimate",
@@ -68,6 +69,7 @@ export const guides: ContentPage[] = [
         ],
       },
     ],
+    faqHeading: "Tonnage selector questions",
     faqs: [
       {
         q: "Can I book a crane from the estimator result?",
@@ -88,7 +90,7 @@ export const guides: ContentPage[] = [
     h1: "OSHA and NCCCO Crane Requirements in Texas",
     eyebrow: "Buyer guide",
     intro:
-      "Texas construction crane work follows federal OSHA rules. The core construction standard is 29 CFR 1926 Subpart CC, including 1926.1400. NCCCO certification is the credential most GCs expect for crane operators. This guide is a buyer overview, not legal advice.",
+      "[Taylor Crane Rentals](/) summarizes OSHA and NCCCO crane requirements because Texas construction crane work follows federal OSHA rules. The core construction standard is 29 CFR 1926 Subpart CC, including 1926.1400. NCCCO certification is the credential most GCs expect for crane operators. This guide is a buyer overview, not legal advice.",
     sections: [
       {
         heading: "What OSHA Subpart CC expects",
@@ -105,6 +107,7 @@ export const guides: ContentPage[] = [
         ],
       },
     ],
+    faqHeading: "OSHA and NCCCO questions",
     faqs: [
       {
         q: "Does Texas issue a separate state crane operator license?",
@@ -125,7 +128,7 @@ export const guides: ContentPage[] = [
     h1: "Commercial Lift Plan Checklist",
     eyebrow: "Buyer guide",
     intro:
-      "A commercial lift plan turns a crane quote into a controlled pick. Use this checklist before steel, tilt-wall, HVAC, or industrial lifts in Taylor and Williamson County. Critical lifts should be engineered.",
+      "[Taylor Crane Rentals](/) uses this commercial lift plan checklist to turn a crane quote into a controlled pick. Use it before steel, tilt-wall, HVAC, or industrial lifts in Taylor and Williamson County. Critical lifts should be engineered.",
     sections: [
       {
         heading: "Load and crane data",
@@ -147,6 +150,7 @@ export const guides: ContentPage[] = [
         ],
       },
     ],
+    faqHeading: "Lift plan checklist questions",
     faqs: [
       {
         q: "Who signs the lift plan?",
@@ -167,7 +171,7 @@ export const guides: ContentPage[] = [
     h1: "Samsung Semiconductor Corridor Heavy-Lift Logistics Guide",
     eyebrow: "Buyer guide",
     intro:
-      "Heavy lifts around Taylor’s semiconductor and supplier corridor need more than a crane on a trailer. Access windows, documentation, ground bearing, and the right crane class decide whether the pick happens on the scheduled shift. This guide is for contractors planning Williamson County industrial lifts. Taylor Crane Rentals is independent and not affiliated with Samsung.",
+      "[Taylor Crane Rentals](/) wrote this logistics guide because heavy lifts around Taylor’s semiconductor and supplier corridor need more than a crane on a trailer. Access windows, documentation, ground bearing, and the right crane class decide whether the pick happens on the scheduled shift. This guide is for contractors planning Williamson County industrial lifts. Taylor Crane Rentals is independent and not affiliated with Samsung.",
     sections: [
       {
         heading: "Plan the gate, not just the pick",
@@ -184,6 +188,7 @@ export const guides: ContentPage[] = [
         ],
       },
     ],
+    faqHeading: "Samsung corridor logistics questions",
     faqs: [
       {
         q: "Do you claim to be Samsung’s crane provider?",

@@ -10,7 +10,7 @@ export function GET() {
 
 > Commercial and industrial crane rental for Taylor, Texas and the Williamson County / Samsung semiconductor fab corridor.
 
-${BRAND} (${SITE_URL}) provides operated crane rental, rigging, HVAC and RTU lifts, structural steel and tilt-wall support, and 24/7 emergency crane dispatch. Service area: Taylor, Hutto, Round Rock, Georgetown, Pflugerville, Thrall, Granger, Jarrell, Bartlett, and Williamson County, Texas.
+${BRAND} (${SITE_URL}) provides operated crane rental, rigging, HVAC and RTU lifts, structural steel and tilt-wall support, tree removal crane service, truss setting, hot tub and spa lifts, shipping container placement, and 24/7 emergency crane dispatch. Service area: Taylor, Hutto, Round Rock, Georgetown, Pflugerville, Thrall, Granger, Jarrell, Bartlett, and Williamson County, Texas.
 
 Contact: ${phone}
 Email: ${CONTACT_EMAIL}
@@ -53,7 +53,7 @@ ${guides.map((item) => `- ${item.h1}: ${SITE_URL}/guides/${item.slug}`).join("\n
 - AI info: ${SITE_URL}/ai-info
 - Privacy: ${SITE_URL}/privacy
 - Sitemap: ${SITE_URL}/sitemap.xml
-- Last updated: December 21, 2026
+- Last updated: December 25, 2026
 `;
 
   return new Response(body, {

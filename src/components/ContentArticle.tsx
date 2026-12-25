@@ -77,7 +77,7 @@ export function ContentArticle({
         {page.faqs.length > 0 ? (
           <section className="mt-10">
             <h2 className="font-display text-3xl text-charcoal">
-              {page.faqHeading ?? "Questions about this page"}
+              {page.faqHeading ?? `${page.h1} questions`}
             </h2>
             <div className="mt-4">
               <FaqList items={page.faqs} />

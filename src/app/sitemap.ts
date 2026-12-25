@@ -3,7 +3,7 @@ import { allPublicPaths } from "@/lib/routes";
 import { SITE_URL } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date("2026-12-21");
+  const lastModified = new Date("2026-12-25");
   return allPublicPaths().map((path) => ({
     url: path === "/" ? SITE_URL : `${SITE_URL}${path}`,
     lastModified,

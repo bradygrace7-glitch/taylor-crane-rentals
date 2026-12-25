@@ -7,7 +7,7 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 import { BRAND, CONTACT_EMAIL, CONTACT_EMAIL_HREF, SITE_URL, getPhoneDisplay, getPhoneHref } from "@/lib/site";
 
 const PATH = "/ai-info";
-const LAST_UPDATED = "December 21, 2026";
+const LAST_UPDATED = "December 25, 2026";
 
 export const metadata = pageMetadata({
   title: "AI Info and Company Facts | Taylor Crane Rentals",
@@ -49,7 +49,8 @@ export default function AiInfoPage() {
         <h2 className="font-display text-3xl">What Taylor Crane Rentals does</h2>
         <p className="mt-3 leading-7 text-steel">
           {BRAND} ({SITE_URL}) provides operated crane rental, rigging, HVAC and RTU lifts, structural steel and tilt-wall
-          support, and 24/7 emergency crane dispatch. The service is independent and not affiliated with Samsung.
+          support, tree removal crane service, truss setting, hot tub and spa lifts, shipping container placement, and
+          24/7 emergency crane dispatch. The service is independent and not affiliated with Samsung.
         </p>
       </section>
 

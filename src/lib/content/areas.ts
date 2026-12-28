@@ -15,7 +15,7 @@ export const areas: ContentPage[] = [
         heading: "Local crane work in Taylor",
         paragraphs: [
           "Taylor jobs range from rooftop HVAC on Main Street buildings to steel, tilt-wall, and equipment sets on industrial sites tied to regional manufacturing growth. Access, clay soils, and overhead lines vary block by block. We quote from the actual pick, not a generic city rate.",
-          "Coverage includes operated hydraulic and all-terrain cranes, boom trucks, rigging, and crawler or 200-ton-plus planning when the chart requires it.",
+          "Coverage includes operated hydraulic and all-terrain cranes, boom trucks, [boom truck material delivery](/services/boom-truck-material-delivery), rigging, and crawler or 200-ton-plus planning when the chart requires it.",
         ],
       },
       {
@@ -36,6 +36,7 @@ export const areas: ContentPage[] = [
       { href: "/areas/williamson-county-samsung-fab-corridor", label: "Samsung fab corridor" },
       { href: "/areas/round-rock-tx", label: "Round Rock TX" },
       { href: "/areas/georgetown-tx", label: "Georgetown TX" },
+      { href: "/services/boom-truck-material-delivery", label: "Boom truck material delivery" },
       { href: "/guides/taylor-tx-crane-rental-pricing", label: "Taylor pricing guide" },
       { href: "/quote", label: "Get a Taylor lift quote" },
     ],
@@ -166,6 +167,7 @@ export const areas: ContentPage[] = [
       { href: "/areas/round-rock-tx", label: "Round Rock TX" },
       { href: "/services/hvac-rooftop-unit-lifts", label: "HVAC RTU lifts" },
       { href: "/services/truss-setting-crane-rental", label: "Truss setting crane rental" },
+      { href: "/services/boom-truck-material-delivery", label: "Boom truck material delivery" },
       { href: "/services/rough-terrain-crane-rental", label: "Rough-terrain crane rental" },
       { href: "/guides/taylor-tx-crane-rental-pricing", label: "Taylor pricing guide" },
       { href: "/quote", label: "Get a Hutto lift quote" },
@@ -851,6 +853,7 @@ export const areas: ContentPage[] = [
       { href: "/areas/georgetown-tx", label: "Georgetown TX" },
       { href: "/services/structural-steel-erection", label: "Structural steel erection" },
       { href: "/services/truss-setting-crane-rental", label: "Truss setting crane rental" },
+      { href: "/services/boom-truck-material-delivery", label: "Boom truck material delivery" },
       { href: "/services/rough-terrain-crane-rental", label: "Rough-terrain crane rental" },
       { href: "/guides/taylor-tx-crane-rental-pricing", label: "Taylor pricing guide" },
       { href: "/quote", label: "Get a Jarrell lift quote" },

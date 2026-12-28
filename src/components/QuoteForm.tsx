@@ -8,6 +8,7 @@ const SERVICES = [
   "Rough-terrain crane rental",
   "Crawler crane rental",
   "Boom truck rental",
+  "Boom truck material delivery",
   "Heavy rigging and machinery moving",
   "HVAC / RTU lift",
   "Structural steel erection",

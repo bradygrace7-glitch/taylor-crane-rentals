@@ -381,7 +381,7 @@ export const services: ContentPage[] = [
         paragraphs: [
           "Boom trucks set up fast in parking lots and alleys. They are a strong fit for HVAC changeouts in Round Rock and Pflugerville, sign installs, and light structural picks in Taylor. Capacity falls off quickly as radius grows, so setback from the building still decides the machine.",
           "If the unit weight and radius push past the boom truck chart, we step up to a 30-ton or 50-ton hydraulic crane rather than force a marginal pick.",
-          "Boom trucks also handle light material placement: trusses, small beams, generators, and mechanical equipment when the crane can sit close. They are a poor fit for long-radius industrial sets and heavy tilt-wall panels.",
+          "Boom trucks also handle light material placement: trusses, small beams, generators, and mechanical equipment when the crane can sit close. They are a poor fit for long-radius industrial sets and heavy tilt-wall panels. Haul-and-set work, where the load rides the deck and then flies to a roof or pad, is quoted on the [boom truck material delivery](/services/boom-truck-material-delivery) page.",
         ],
       },
       {
@@ -451,6 +451,7 @@ export const services: ContentPage[] = [
     ],
     related: [
       { href: "/services/hvac-rooftop-unit-lifts", label: "HVAC and RTU lifts" },
+      { href: "/services/boom-truck-material-delivery", label: "Boom truck material delivery" },
       { href: "/fleet/30-ton-crane-rental", label: "30-ton crane rental" },
       { href: "/areas/round-rock-tx", label: "Round Rock crane rental" },
       { href: "/services/tree-removal-crane-service", label: "Tree removal crane service" },
@@ -1143,6 +1144,7 @@ export const services: ContentPage[] = [
     related: [
       { href: "/services/structural-steel-erection", label: "Structural steel erection" },
       { href: "/services/boom-truck-rental", label: "Boom truck rental" },
+      { href: "/services/boom-truck-material-delivery", label: "Boom truck material delivery" },
       { href: "/services/rough-terrain-crane-rental", label: "Rough-terrain crane rental" },
       { href: "/fleet/50-ton-crane-rental", label: "50-ton crane rental" },
       { href: "/areas/jarrell-tx", label: "Jarrell crane rental" },
@@ -1371,6 +1373,142 @@ export const services: ContentPage[] = [
       { href: "/fleet/50-ton-crane-rental", label: "50-ton crane rental" },
       { href: "/guides/taylor-tx-crane-rental-pricing", label: "Taylor pricing guide" },
       { href: "/quote", label: "Request a container lift quote" },
+    ],
+  },
+  {
+    slug: "boom-truck-material-delivery",
+    title: "Boom Truck Material Delivery Taylor TX",
+    description:
+      "Boom truck material delivery in Taylor, TX. Flatbed boom truck crane service for lumber, trusses, steel, precast, generators, and rooftop HVAC curbs across Williamson County.",
+    h1: "Boom Truck Material Delivery in Taylor, TX",
+    eyebrow: "Services",
+    intro:
+      "[Taylor Crane Rentals](/) quotes boom truck material delivery when the load rides the deck and then flies to the set point in one trip. Boom truck rental Taylor TX for this work covers roofing bundles, lumber, trusses, steel beams, precast, generators, rooftop HVAC curbs, and jobsite equipment a forklift cannot place. HVAC changeouts and signs stay on the [boom truck rental](/services/boom-truck-rental) page.",
+    sections: [
+      {
+        heading: "When a delivery truck still needs a crane on the same visit",
+        paragraphs: [
+          "A flatbed can drop many loads at grade if a forklift is already on site. Boom truck crane service is the right call when the set point is a roof, a second-story deck, a fenced yard, or a pad the delivery truck cannot reach. Payload and boom share one chassis, so the crew can set material as soon as outriggers are down.",
+          "Say whether the supplier truck can occupy the crane pad. A transfer from a delivery trailer onto the boom truck deck is a different plan from a truck that arrives already loaded.",
+        ],
+        subsections: [
+          {
+            heading: "Roofing bundles, lumber, and truss packages",
+            paragraphs: [
+              "Roofing bundles stage on the street or drive, fly to the roof, and land on the deck for the roofing crew. Lumber packages and wall panels follow the same pattern on houses and light-commercial shells. Send bundle count, package weight, and roof height. A two-story eave and extra setback both consume boom. Truss packages are longer and wind-sensitive; see [truss setting crane rental](/services/truss-setting-crane-rental) for a full sequence. A boom truck can still deliver and shake out residential trusses when it sits close to the slab.",
+            ],
+          },
+          {
+            heading: "Steel, precast, generators, and rooftop HVAC curbs",
+            paragraphs: [
+              "Light steel beams, lintels, and small precast pieces fit a boom truck when weight and radius stay inside the chart. Generators, compressors, rooftop HVAC curbs, welders, and mechanical skids also ride a flatbed boom truck on a paved pad with a short pick. Heavy tilt-wall, long steel, and loaded containers belong on [structural steel erection](/services/structural-steel-erection), [tilt-wall panel erection](/services/modular-tilt-wall-panel-erection), or [shipping container placement](/services/shipping-container-placement). Send the heaviest piece and any precast insert or spreader notes.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Boom truck sizes, deck capacity, and boom reach",
+        paragraphs: [
+          "Nameplate tonnage is not capacity at radius. Dispatch sizes the truck from piece weight, pick and set radius, hook height, and remaining deck payload.",
+        ],
+        subsections: [
+          {
+            heading: "15-ton to 45-ton boom trucks and flatbed payload",
+            paragraphs: [
+              "Typical boom trucks here run from about 15-ton to 45-ton. Smaller trucks fit tighter Taylor streets. Larger trucks hold more chart at radius and often carry a longer boom. Deck capacity is separate from crane capacity: lumber, banding, and dunnage can overweight a truck that can still lift the generator. Send loaded deck weight with the heaviest piece. Reach must clear parapets, eaves, and the far roof edge. A [30-ton crane](/fleet/30-ton-crane-rental) or [50-ton crane](/fleet/50-ton-crane-rental) is the usual step-up.",
+            ],
+          },
+          {
+            heading: "Outrigger footprint on paved lots and unfinished pads",
+            paragraphs: [
+              "Outriggers need a firm, level pad wider than the truck. Fire lanes, vault lids, and landscaped islands shrink that footprint. After rain, Williamson County clay pumps under a boom truck, so mats or another setup side may be required. Unfinished Hutto and Jarrell pads may refuse a highway boom truck. Tell dispatch if the setup is pavement, caliche, or dirt, and note low service drops or a narrow gate.",
+            ],
+          },
+          {
+            heading: "When a boom truck beats an all-terrain crane or a telehandler",
+            paragraphs: [
+              "A boom truck beats a mobile [all-terrain crane](/services/all-terrain-crane-rental) when the pick is light, the radius is short, and the job needs delivery plus lift in one mobilization. Step up to all-terrain when radius, piece weight, or site rules sit past the boom-truck chart. A telehandler wins when the load stays at grade and the forks can reach. Once the load must clear a roof, fence, or second-story wall, book the boom truck.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What changes the cost of a boom truck material drop",
+        paragraphs: [
+          "Operated boom truck work often plans around $155–$220 per hour. These are planning ranges, not a bid. See the [Taylor TX pricing guide](/guides/taylor-tx-crane-rental-pricing). Hours, travel, wait time, and stop count move the invoice.",
+        ],
+        subsections: [
+          {
+            heading: "Hourly minimums, portal-to-portal travel, and wait time",
+            paragraphs: [
+              "Most boom truck jobs carry a 3- or 4-hour minimum. Portal-to-portal billing can include travel to the first stop and back. A late supplier can burn the minimum before the first bundle flies, so book against a realistic delivery time. Sunday and holiday windows bill higher. Mats, a signal person, and a street permit sit outside the hourly rate when the site needs them.",
+            ],
+          },
+          {
+            heading: "Multi-stop drops on one mobilization",
+            paragraphs: [
+              "A flatbed boom truck Taylor TX crew can cover more than one drop when stops are close, the deck is loaded for the sequence, and each pad can take outriggers. Travel between sites, extra setup, and leftover deck weight count on the quote. Send every address and piece list. Two Taylor roofs on one street are a different day from Taylor, Round Rock, then a Hutto slab.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Material delivery setups across Taylor and Williamson County",
+        paragraphs: [
+          "Material boom truck rental covers Taylor, Round Rock, Georgetown, Hutto, Pflugerville, and Jarrell. The setup photo and the pad decide the truck.",
+        ],
+        subsections: [
+          {
+            heading: "SH 130, US 79, and the Samsung Taylor corridor",
+            paragraphs: [
+              "US 79 ties Taylor, Hutto, and Thrall. SH 130 feeds Georgetown, Round Rock, and Pflugerville commercial sites. The Samsung Taylor corridor adds supplier yards, unfinished industrial pads, and gate rules. Taylor Crane Rentals is independent and not affiliated with Samsung. Corridor drops still need piece weights, a setup photo, and any owner insurance notes. See [Taylor crane rental](/areas/taylor-tx) and the [Samsung fab corridor](/areas/williamson-county-samsung-fab-corridor).",
+            ],
+          },
+          {
+            heading: "Residential pads and occupied commercial sites",
+            paragraphs: [
+              "Residential roofing and lumber drops in Taylor, Hutto, and Jarrell often set up on the street or drive. Overhead lines, parked trades, and HOA hours still matter. Occupied Round Rock, Georgetown, and Pflugerville sites add customers, fire lanes, and property-manager windows. Street, sidewalk, or lane occupancy may need a city permit. See [Round Rock](/areas/round-rock-tx), [Hutto](/areas/hutto-tx), and [Jarrell](/areas/jarrell-tx).",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "How to brief dispatch for a boom truck crane service quote",
+        paragraphs: [
+          "Send city, date, piece list, heaviest and longest pieces, set height, and photos of the setup side and drop point. Say whether the load rides our deck or a supplier truck. Note overhead lines, street occupancy, and stop count. Use the [quote form](/quote), call (737) 344-4635, or email drawings to dispatch@taylorcranerentals.com. If the chart says step up, the quote will say so before the truck rolls.",
+        ],
+      },
+    ],
+    faqHeading: "Boom truck material delivery questions",
+    faqs: [
+      {
+        q: "What is boom truck material delivery?",
+        a: "The load rides a flatbed boom truck, then the boom places it on a roof, slab, or pad when a delivery truck alone cannot put the material where the crew needs it.",
+      },
+      {
+        q: "Can a flatbed boom truck fly roofing bundles onto a roof?",
+        a: "Yes, when bundle weight, roof height, and radius fit the chart and the truck has a legal setup. Send bundle count, package weight, and a setup photo.",
+      },
+      {
+        q: "How much does boom truck rental cost in Taylor TX?",
+        a: "Operated boom truck work often plans around $155–$220 per hour with a 3- or 4-hour minimum, plus travel. Wait time, multi-stop drops, mats, and permits change the invoice.",
+      },
+      {
+        q: "When should I book a telehandler or a larger crane instead?",
+        a: "Use a telehandler when the load stays at grade and the forks can reach. Step up to a 30-ton, 50-ton, or all-terrain crane when weight, roof height, or radius sit near the boom-truck chart.",
+      },
+      {
+        q: "What should I send to quote boom truck crane service?",
+        a: "City, date, piece list, heaviest pieces, set height, setup photos, and stop count. Call (737) 344-4635 or email dispatch@taylorcranerentals.com.",
+      },
+    ],
+    related: [
+      { href: "/services/boom-truck-rental", label: "Boom truck rental" },
+      { href: "/services/truss-setting-crane-rental", label: "Truss setting crane rental" },
+      { href: "/fleet/30-ton-crane-rental", label: "30-ton crane rental" },
+      { href: "/areas/taylor-tx", label: "Taylor crane rental" },
+      { href: "/guides/taylor-tx-crane-rental-pricing", label: "Taylor pricing guide" },
+      { href: "/quote", label: "Request a material delivery quote" },
     ],
   },
 ];

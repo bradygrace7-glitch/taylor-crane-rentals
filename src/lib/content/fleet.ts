@@ -44,6 +44,7 @@ export const fleet: ContentPage[] = [
     related: [
       { href: "/fleet/50-ton-crane-rental", label: "50-ton crane rental" },
       { href: "/services/hvac-rooftop-unit-lifts", label: "HVAC RTU lifts" },
+      { href: "/services/boom-truck-material-delivery", label: "Boom truck material delivery" },
       { href: "/guides/crane-tonnage-reach-selector", label: "Tonnage selector" },
     ],
   },

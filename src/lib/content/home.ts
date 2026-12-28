@@ -16,6 +16,7 @@ export const homeServiceLines: Record<string, string> = {
   "truss-setting-crane-rental": "Roof truss lifts for Taylor-area framers.",
   "hot-tub-spa-pool-crane-lifts": "Over-the-house spa, swim spa, and pool-shell picks.",
   "shipping-container-placement": "Container sets a tilt-bed truck cannot reach.",
+  "boom-truck-material-delivery": "Haul-and-set delivery for lumber, trusses, steel, and rooftop loads.",
 };
 
 export const homeFleetLines: Record<string, string> = {

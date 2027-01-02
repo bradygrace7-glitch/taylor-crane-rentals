@@ -10,9 +10,9 @@ import { breadcrumbJsonLd, faqJsonLd, pageMetadata } from "@/lib/seo";
 import { TRUST_SIGNALS, getPhoneDisplay, getPhoneHref } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Crane Rental Taylor TX | Williamson County Lift Quotes",
+  title: "Crane Rental Taylor TX",
   description:
-    "Taylor Crane Rentals: operated crane rental, HVAC lifts, steel, rigging, and 24/7 emergency crane service in Taylor, TX and the Samsung fab corridor.",
+    "Crane rental Taylor TX dispatch and quotes for HVAC, steel, rigging, and 24/7 emergency lifts across Williamson County and the Samsung fab corridor.",
   path: "/",
 });
 
@@ -32,8 +32,9 @@ export default function HomePage() {
               Crane rental for Taylor and the Samsung fab corridor
             </h1>
             <p className="mt-4 max-w-xl text-lg leading-8 text-sand/85">
-              Taylor Crane Rentals is the local crane service for operated hydraulic, all-terrain, rough-terrain, and
-              crawler lifts. NCCCO-certified operators, OSHA 1926.1400 planning, engineered lift plans, and 24/7 dispatch.
+              Taylor Crane Rentals is a local crane rental dispatch and quote service for operated hydraulic,
+              all-terrain, rough-terrain, and crawler lifts. Local crane companies fulfill rentals with NCCCO-certified
+              operators, OSHA 1926.1400 planning, engineered lift plans, and 24/7 dispatch.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href={phoneHref} className="rounded bg-amber px-5 py-3 font-display text-xl font-semibold text-charcoal">
@@ -55,10 +56,14 @@ export default function HomePage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-12">
-        <h2 className="font-display text-4xl">Taylor crane service for commercial and industrial lifts</h2>
+        <h2 className="font-display text-4xl">Taylor crane dispatch for commercial and industrial lifts</h2>
         <p className="mt-2 max-w-3xl text-steel">
-          Operated crane and rigging services for Taylor and the Williamson County corridor. Open a service page for
-          crane class, access, and quote notes.
+          Operated crane and rigging quotes for Taylor and the Williamson County corridor. Open a service page for
+          crane class, access, and quote notes, including{" "}
+          <Link href="/services/boom-truck-material-delivery" className="font-semibold underline">
+            boom truck material delivery
+          </Link>
+          .
         </p>
         <ul className="mt-6 grid gap-2 md:grid-cols-2">
           {services.map((item) => (
@@ -109,8 +114,9 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 py-12">
           <h2 className="font-display text-4xl">Industrial and commercial lift work across the corridor</h2>
           <p className="mt-3 max-w-3xl leading-7 text-steel">
-            Taylor Crane Rentals quotes operated crane rental for contractors who need a machine, a certified operator, and a
-            plan that matches the pad. Use the city notes below, then send weight, radius, and photos or call {phoneDisplay}.
+            Taylor Crane Rentals quotes operated crane rental for contractors who need a machine, an NCCCO-certified
+            operator from a local crane company, and a plan that matches the pad. Use the city notes below, then send
+            weight, radius, and photos or call {phoneDisplay}.
           </p>
           <div className="mt-8 grid gap-6 md:grid-cols-2">
             {homeUseCases.map((item) => (
@@ -153,7 +159,12 @@ export default function HomePage() {
             <li>Boom truck: signs, light steel, and many RTU changeouts with a short setback.</li>
             <li>30-ton to 50-ton hydraulic: heavier HVAC, small steel packages, and tighter commercial radii.</li>
             <li>100-ton to 150-ton all-terrain: longer commercial radii, tilt-wall, and industrial equipment.</li>
-            <li>200-ton-plus and crawler: fab-corridor process equipment, long steel, and multi-day pad work.</li>
+            <li>
+              <Link href="/fleet/200-ton-heavy-lift-crane-rental" className="font-semibold underline">
+                200-ton-plus heavy lift
+              </Link>{" "}
+              and crawler: fab-corridor process equipment, long steel, and multi-day pad work.
+            </li>
           </ul>
         </div>
       </section>
@@ -162,9 +173,9 @@ export default function HomePage() {
         <div className="mx-auto max-w-6xl px-4 py-12">
           <h2 className="font-display text-4xl">Operated rental versus bare crane rental</h2>
           <p className="mt-4 max-w-3xl leading-7 text-steel">
-            Most GCs book operated rental: the crane, an NCCCO-certified operator, and standard rigging, billed hourly with a
-            minimum. Bare rental is equipment only for contractors who already employ certified operators and run their own
-            lift plans. Read the{" "}
+            Most GCs book operated rental: the crane, an NCCCO-certified operator from the fulfilling local crane company,
+            and standard rigging, billed hourly with a minimum. Bare rental is equipment only for contractors who already
+            employ certified operators and run their own lift plans. Read the{" "}
             <Link href="/fleet/operated-vs-bare-crane-rental" className="font-semibold underline">
               operated vs. bare rental guide
             </Link>{" "}
@@ -183,7 +194,12 @@ export default function HomePage() {
           </p>
           <p>
             Street occupancy in Round Rock, Georgetown, Taylor, and other cities often needs a municipal permit. Larger
-            all-terrain cranes can also need TxDOT oversize permits and escorts. Dispatch flags likely permits during quoting.
+            all-terrain cranes can also need TxDOT oversize permits and escorts. Dispatch flags likely permits during
+            quoting. Use the{" "}
+            <Link href="/guides/commercial-lift-plan-checklist" className="font-semibold underline">
+              commercial lift plan checklist
+            </Link>{" "}
+            before a critical pick.
           </p>
         </div>
       </section>

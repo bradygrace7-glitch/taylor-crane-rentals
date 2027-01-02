@@ -21,7 +21,7 @@ export default function FleetPage() {
       />
       <IndexGrid
         title="Fleet and tonnage"
-        intro="Choose a starting crane class for Williamson County work. Final selection depends on weight, radius, height, and the load chart."
+        intro="Choose a starting crane class for Williamson County work. Taylor Crane Rentals quotes these classes through local crane companies. Final selection depends on weight, radius, height, and the load chart."
         crumbs={[
           { name: "Home", path: "/" },
           { name: "Fleet", path: "/fleet" },

@@ -5,39 +5,144 @@ export const areas: ContentPage[] = [
     slug: "taylor-tx",
     title: "Crane Rental Taylor TX",
     description:
-      "Crane rental in Taylor, TX for commercial, industrial, and Samsung fab corridor lifts. Operated cranes, HVAC picks, steel, and 24/7 dispatch.",
+      "Crane rental in Taylor, TX for commercial, industrial, and Samsung fab corridor lifts. Local dispatch quotes operated cranes, HVAC, steel, and 24/7 support.",
     h1: "Crane Rental in Taylor, TX",
     eyebrow: "Service area",
     intro:
-      "[Taylor Crane Rentals](/) is built for Taylor, Texas: downtown and SH-79 commercial work, industrial pads on the east side, and the heavy-lift demand that comes with the Williamson County semiconductor corridor. Request an operated crane, a lift plan, or 24/7 emergency dispatch from one local quote desk.",
+      "[Taylor Crane Rentals](/) is a local crane rental dispatch and quote service for Taylor, Texas: downtown and US-79 commercial work, industrial pads on the east side, Taylor ISD campuses, and the heavy-lift demand that comes with the Williamson County semiconductor corridor around the Samsung Taylor fab. Request an operated crane, a lift plan, or 24/7 emergency dispatch from one local quote desk. Rentals are fulfilled by local crane companies whose operators are NCCCO-certified.",
     sections: [
       {
-        heading: "Local crane work in Taylor",
+        heading: "What crane work looks like in Taylor",
         paragraphs: [
-          "Taylor jobs range from rooftop HVAC on Main Street buildings to steel, tilt-wall, and equipment sets on industrial sites tied to regional manufacturing growth. Access, clay soils, and overhead lines vary block by block. We quote from the actual pick, not a generic city rate.",
-          "Coverage includes operated hydraulic and all-terrain cranes, boom trucks, [boom truck material delivery](/services/boom-truck-material-delivery), rigging, and crawler or 200-ton-plus planning when the chart requires it.",
+          "Taylor jobs range from rooftop HVAC on Main Street buildings to steel, tilt-wall, and equipment sets on industrial sites tied to regional manufacturing growth. Access, clay soils, and overhead lines vary block by block. Dispatch quotes from the actual pick, not a generic city rate.",
+          "Coverage includes operated hydraulic and all-terrain cranes, boom trucks, [boom truck material delivery](/services/boom-truck-material-delivery), rigging, and crawler or [200-ton-plus heavy lift](/fleet/200-ton-heavy-lift-crane-rental) planning when the chart requires it. Nameplate tonnage is not capacity at radius.",
+        ],
+        subsections: [
+          {
+            heading: "Commercial HVAC, steel, and downtown setups",
+            paragraphs: [
+              "Downtown Taylor and Main Street buildings still generate RTU changeouts, light steel, and equipment sets on tight lots. Size the crane from unit weight, roof height, and setback. A boom truck covers many short-radius picks. A [30-ton crane](/fleet/30-ton-crane-rental) or [50-ton crane](/fleet/50-ton-crane-rental) is common when the crane sits farther from the wall. See [HVAC and RTU lifts](/services/hvac-rooftop-unit-lifts) and [structural steel erection](/services/structural-steel-erection).",
+            ],
+          },
+          {
+            heading: "Industrial pads, tilt-wall, and fab-support equipment",
+            paragraphs: [
+              "East-side and corridor industrial pads need more chart, more mats, and often a written lift plan. [Tilt-wall panel erection](/services/modular-tilt-wall-panel-erection) and [heavy rigging](/services/heavy-rigging-machinery-moving) are quoted from drawings, radius, and the laydown plan. Process equipment, duct banks, precast, and long steel often step up to a [100-ton crane](/fleet/100-ton-crane-rental) or larger all-terrain class. Taylor Crane Rentals is independent and not affiliated with Samsung.",
+            ],
+          },
+          {
+            heading: "Schools, churches, trees, and residential specialty picks",
+            paragraphs: [
+              "Taylor ISD campuses, churches, and occupied neighborhoods add exclusion zones and limited windows. Tree crews use crane support for sectional picks over houses. Framers book [truss setting](/services/truss-setting-crane-rental). Homeowners book [hot tub and spa lifts](/services/hot-tub-spa-pool-crane-lifts) and [shipping container placement](/services/shipping-container-placement) when a tilt-bed truck cannot reach the set point.",
+            ],
+          },
         ],
       },
       {
-        heading: "Nearby cities on the same dispatch board",
+        heading: "Where Taylor crane jobs usually happen",
         paragraphs: [
-          "Hutto, Thrall, Granger, Round Rock, Georgetown, Pflugerville, and Jarrell are on the same Williamson County service map. Travel and mobilization are stated on the quote.",
+          "Taylor sits in Williamson County at the crossing of US-79 and SH-95. Those roads create downtown storefronts, retail roofs, school sites, and industrial approaches toward Thrall and Granger. Street occupancy can need a city permit. Setup photos matter more than the intersection name.",
+        ],
+        subsections: [
+          {
+            heading: "Downtown Taylor, Main Street, and US-79",
+            paragraphs: [
+              "Downtown Taylor mixes older commercial buildings, overhead lines, and limited outrigger room. US-79, also signed SH-79 through parts of the corridor, carries retail, restaurants, and commercial roofs toward Hutto. A finished lot can still hide vaults, irrigation, and recently backfilled trenches. After rain, clay and fill change outrigger bearing.",
+            ],
+          },
+          {
+            heading: "SH-95, Taylor ISD, and nearby neighborhoods",
+            paragraphs: [
+              "SH-95 runs north toward Granger and south through Taylor neighborhoods and school sites. Taylor ISD campuses often need a window that keeps students, buses, and staff clear of the fall zone. Send the setup side, roof height, and any district or property-manager rules with the quote.",
+            ],
+          },
+          {
+            heading: "Samsung Taylor fab corridor and nearby industrial areas",
+            paragraphs: [
+              "The Samsung Taylor fab and nearby supplier and industrial areas add gate windows, orientation, insurance certificates, and heavier crane classes. Corridor picks often sit farther from a clean setup point than a downtown storefront. See the [Samsung fab corridor](/areas/williamson-county-samsung-fab-corridor) page and the [heavy-lift logistics guide](/guides/samsung-corridor-heavy-lift-logistics). Owner site rules are scoped during quoting.",
+            ],
+          },
+        ],
+        bullets: [
+          "Downtown Taylor and Main Street commercial roofs",
+          "US-79 retail and commercial corridors",
+          "SH-95 school, church, and neighborhood setups",
+          "Taylor ISD campuses and occupied sites",
+          "Samsung Taylor fab corridor and nearby industrial pads",
+        ],
+      },
+      {
+        heading: "How is a Taylor crane rental quoted?",
+        paragraphs: [
+          "A Taylor crane quote starts with load weight including rigging, pick and set radii, hook height, ground, overhead lines, date, and whether the owner wants an engineered lift plan. Use the [tonnage and reach selector](/guides/crane-tonnage-reach-selector) as a planning aid, then confirm against the chart. Planning ranges are on the [Taylor TX pricing guide](/guides/taylor-tx-crane-rental-pricing). Those figures are estimates, not a bid.",
+          "Operated boom trucks and 30–100 ton hydraulic or all-terrain cranes cover most Taylor commercial work. Heavier industrial and fab-corridor picks step up from there. Review the [commercial lift plan checklist](/guides/commercial-lift-plan-checklist) before steel, tilt-wall, or critical equipment sets.",
+        ],
+        subsections: [
+          {
+            heading: "Do Taylor street setups need a permit?",
+            paragraphs: [
+              "Often yes, if the crane, outriggers, or traffic control occupy a street, lane, sidewalk, or other public right-of-way. If the crane stays entirely on private property, a right-of-way permit is often unnecessary. Oversize travel can also need TxDOT permits. Dispatch flags likely permits during quoting.",
+            ],
+          },
+          {
+            heading: "Ground, access, and crane class",
+            paragraphs: [
+              "Williamson County clay after rain, fill, vaults, and trenches are common hold points. Mats or plates may be required. A [boom truck](/services/boom-truck-rental) fits many RTU and material-delivery jobs. A [rough-terrain crane](/services/rough-terrain-crane-rental) is the better arrival when the pad is still dirt or caliche. An [all-terrain crane](/services/all-terrain-crane-rental) fits road travel plus longer commercial or industrial radii.",
+            ],
+          },
+          {
+            heading: "Nearby cities on the same dispatch board",
+            paragraphs: [
+              "Hutto, Thrall, Granger, Round Rock, Georgetown, Pflugerville, and Jarrell are on the same Williamson County service map. Travel and mobilization are stated on the quote. Emergency calls are taken 24/7 when a suitable crane and crew are on the board. See [Hutto crane rental](/areas/hutto-tx) and [Thrall and Granger crane rental](/areas/thrall-granger-tx).",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "What should a Taylor buyer send before booking?",
+        paragraphs: [
+          "Send weight, dimensions, radius, height, setup photos, ground notes, and the preferred date. Drawings help on steel, tilt-wall, HVAC, and plant equipment. Say if the site is downtown, a Taylor ISD campus, a US-79 retail roof, or a fab-corridor pad. Use the [free lift quote form](/quote) or call dispatch.",
         ],
       },
     ],
     faqHeading: "Taylor crane rental questions",
     faqs: [
       {
+        q: "Do you offer crane rental in Taylor, TX?",
+        a: "Yes. Taylor Crane Rentals is a local crane rental dispatch and quote service for Taylor commercial, school, downtown, and industrial lifts. Rentals are fulfilled by local crane companies whose operators are NCCCO-certified.",
+      },
+      {
         q: "Do you offer same-week crane rental in Taylor?",
         a: "Often yes for boom truck and 30–50 ton commercial picks. Heavy lifts and crawler assembly need more lead time.",
+      },
+      {
+        q: "Do Taylor street crane setups need a permit?",
+        a: "Often yes if the crane, outriggers, or a lane closure occupy the street or another public right-of-way. Dispatch flags permit needs during quoting.",
+      },
+      {
+        q: "What size crane is typical for a Taylor RTU changeout?",
+        a: "It depends on unit weight, roof height, and setback. A boom truck covers many short-radius picks. A 30-ton or 50-ton crane is common when the crane sits farther from the wall.",
+      },
+      {
+        q: "Can you support lifts near the Samsung Taylor fab without claiming to be Samsung’s contractor?",
+        a: "Yes. The service is independent and not affiliated with Samsung. Owner site rules, credentials, and lift-plan requirements are scoped during quoting.",
+      },
+      {
+        q: "What does a Taylor crane rental cost?",
+        a: "Operated crane rental in this Williamson County market is usually an hourly rate plus mobilization. Planning ranges are on the Taylor pricing guide. The written quote is the bid for your pick.",
       },
     ],
     related: [
       { href: "/areas/williamson-county-samsung-fab-corridor", label: "Samsung fab corridor" },
+      { href: "/areas/hutto-tx", label: "Hutto TX" },
       { href: "/areas/round-rock-tx", label: "Round Rock TX" },
       { href: "/areas/georgetown-tx", label: "Georgetown TX" },
+      { href: "/services/hvac-rooftop-unit-lifts", label: "HVAC RTU lifts" },
       { href: "/services/boom-truck-material-delivery", label: "Boom truck material delivery" },
+      { href: "/fleet/50-ton-crane-rental", label: "50-ton crane rental" },
+      { href: "/fleet/200-ton-heavy-lift-crane-rental", label: "200-ton+ heavy lift" },
       { href: "/guides/taylor-tx-crane-rental-pricing", label: "Taylor pricing guide" },
+      { href: "/guides/commercial-lift-plan-checklist", label: "Lift plan checklist" },
       { href: "/quote", label: "Get a Taylor lift quote" },
     ],
   },
@@ -596,7 +701,7 @@ export const areas: ContentPage[] = [
     slug: "thrall-granger-tx",
     title: "Crane Rental Thrall and Granger TX",
     description:
-      "Crane rental for Thrall and Granger, TX. Rural Williamson County ag equipment, grain elevators, school and church lifts, and storm recovery east and north of Taylor.",
+      "Crane rental for Thrall and Granger, TX. Rural Williamson County ag equipment, grain elevators, school and church lifts, and storm recovery.",
     h1: "Crane Rental in Thrall and Granger, TX",
     eyebrow: "Service area",
     intro:
@@ -861,7 +966,7 @@ export const areas: ContentPage[] = [
   },
   {
     slug: "williamson-county-samsung-fab-corridor",
-    title: "Williamson County and Samsung Fab Corridor Crane Rental",
+    title: "Samsung Fab Corridor Crane Rental",
     description:
       "Crane rental for Williamson County and the Samsung semiconductor fab corridor: Taylor, Hutto, Thrall, Granger, and nearby industrial cities.",
     h1: "Williamson County and Samsung Fab Corridor Crane Rental",
@@ -873,7 +978,7 @@ export const areas: ContentPage[] = [
         heading: "What corridor jobs usually need",
         paragraphs: [
           "Fab, supplier, and logistics sites often require site orientation, a written lift plan, operator credentials, and a defined delivery window. Equipment is heavier, radii are longer, and after-hours work is common. All-terrain and crawler cranes show up more often than on a simple retail RTU.",
-          "This site is an independent crane-rental lead service for contractors working the corridor. It is not affiliated with Samsung. We plan lifts to the owner’s site rules and OSHA requirements.",
+          "This site is a local crane rental dispatch and quote service for contractors working the corridor. Rentals are fulfilled by local crane companies whose operators are NCCCO-certified. It is not affiliated with Samsung. Quoted lifts are planned to the owner’s site rules and OSHA requirements. Heavy corridor picks often need [200-ton-plus crane rental](/fleet/200-ton-heavy-lift-crane-rental).",
         ],
         bullets: [
           "Taylor as the corridor hub",
@@ -892,7 +997,7 @@ export const areas: ContentPage[] = [
     faqs: [
       {
         q: "Are you an official Samsung crane contractor?",
-        a: "No. Taylor Crane Rentals is an independent local crane rental and lead-generation service for contractors working in Taylor and Williamson County, including the fab corridor.",
+        a: "No. Taylor Crane Rentals is an independent local crane rental dispatch and quote service for contractors working in Taylor and Williamson County, including the fab corridor.",
       },
     ],
     related: [

@@ -3,13 +3,13 @@ import type { ContentPage } from "@/lib/content/types";
 export const services: ContentPage[] = [
   {
     slug: "all-terrain-crane-rental",
-    title: "All-Terrain Crane Rental in Taylor, TX",
+    title: "All-Terrain Crane Rental Taylor TX",
     description:
-      "All-terrain crane rental for Taylor, TX and the Williamson County fab corridor. Roadable AT cranes, NCCCO operators, and engineered lift plans for commercial and industrial picks.",
+      "All-terrain crane rental for Taylor, TX and the Williamson County fab corridor. Roadable AT cranes, NCCCO operators, and engineered lift plans.",
     h1: "All-Terrain Crane Rental in Taylor and Williamson County",
     eyebrow: "Services",
     intro:
-      "[Taylor Crane Rentals](/) quotes all-terrain crane rental as the workhorse choice for Taylor, Hutto, Round Rock, and Samsung-corridor jobs that need highway travel plus strong capacity on the pad. Operated AT cranes ship with NCCCO-certified operators, OSHA 1926.1400 planning, and 24/7 support when the schedule moves.",
+      "[Taylor Crane Rentals](/) is a local crane rental dispatch and quote service for all-terrain crane rental on Taylor, Hutto, Round Rock, and Samsung-corridor jobs that need highway travel plus strong capacity on the pad. Operated AT rentals are fulfilled by local crane companies whose operators are NCCCO-certified, with OSHA 1926.1400 planning and 24/7 support when the schedule moves.",
     sections: [
       {
         heading: "When an all-terrain crane is the right machine",
@@ -44,7 +44,7 @@ export const services: ContentPage[] = [
         heading: "What we plan before the crane rolls",
         paragraphs: [
           "Every AT quote starts with weight, radius, boom and jib needs, ground bearing, and overhead obstructions. If the pick is critical, we scope an engineered lift plan, mats, and any city or TxDOT permit the travel route or street setup requires.",
-          "Planning hourly ranges for operated AT work in this market often fall near the 100-ton to 200-ton bands on our pricing guide. Mobilization rises when counterweight trucks and escorts are required. Nights, Sundays, and holidays carry overtime or emergency rates.",
+          "Planning hourly ranges for operated AT work in this market often fall near the 100-ton to 200-ton bands on the [pricing guide](/guides/taylor-tx-crane-rental-pricing). Mobilization rises when counterweight trucks and escorts are required. Nights, Sundays, and holidays carry overtime or emergency rates. Corridor equipment sets can also need a [200-ton-plus heavy lift crane](/fleet/200-ton-heavy-lift-crane-rental).",
           "Industrial and fab-corridor owners often want operator credentials, inspection status, insurance certificates, and a written lift plan before the crane enters the gate. Flag those rules on the quote form so the package is ready.",
         ],
       },
@@ -94,7 +94,7 @@ export const services: ContentPage[] = [
   },
   {
     slug: "mobile-hydraulic-crane-rental",
-    title: "Mobile Hydraulic Crane Rental Taylor TX",
+    title: "Hydraulic Crane Rental Taylor TX",
     description:
       "Mobile hydraulic crane rental in Taylor, Texas. Truck-mounted hydraulic cranes for commercial construction, plant work, and Williamson County lift quotes.",
     h1: "Mobile Hydraulic Crane Rental for Taylor, TX Jobsites",
@@ -129,7 +129,7 @@ export const services: ContentPage[] = [
       {
         heading: "Operated rental, inspections, and site rules",
         paragraphs: [
-          "Operated hydraulic rentals include an NCCCO-certified operator. The crane’s inspection status, setup, and power-line clearance follow OSHA 1926 Subpart CC. If your GC requires a lift director or documented pre-lift meeting, say so on the quote form.",
+          "Operated hydraulic rentals are fulfilled by local crane companies whose operators are NCCCO-certified. The crane’s inspection status, setup, and power-line clearance follow OSHA 1926 Subpart CC. If your GC requires a lift director or documented pre-lift meeting, say so on the quote form.",
           "Ask for the crane’s annual inspection documentation with the quote package. Shift inspections happen before the machine works. Qualified riggers and a signal person can be added when the customer crew is not covering those roles.",
         ],
         bullets: [
@@ -157,7 +157,7 @@ export const services: ContentPage[] = [
         paragraphs: [
           "A useful hydraulic quote starts with four numbers: load weight including rigging, pick radius, set radius, and hook height. Add the city, the setup side of the building, and whether the crane can sit on private pavement or must occupy a street. Photos of the curb, alley, or lot save a second call. If the GC wants a lift director, a documented pre-lift meeting, or weekend hours, put that on the form before the machine is assigned.",
           "Hydraulic truck cranes are the everyday commercial tool in Taylor, Hutto, Round Rock, Georgetown, and Pflugerville because they combine road travel with a useful chart for HVAC, light steel, and equipment. They are the wrong tool when the pad is unfinished dirt, when the radius belongs to an all-terrain crane, or when the pick is a multi-day heavy industrial sequence. Dispatch will say so rather than stretch a 30-ton chart past a safe radius.",
-          "Operated hydraulic rental includes the crane and an NCCCO-certified operator. The customer still provides accurate load data, a clear exclusion zone, and site access. If power lines cross the boom path, the lift is redesigned or the utility is coordinated before the boom leaves the cradle. Call the number on this site or send the lift details with the quote request.",
+          "Operated hydraulic rental includes the crane and an NCCCO-certified operator from the fulfilling local crane company. The customer still provides accurate load data, a clear exclusion zone, and site access. If power lines cross the boom path, the lift is redesigned or the utility is coordinated before the boom leaves the cradle. Call the number on this site or send the lift details with the quote request.",
         ],
       },
     ],
@@ -188,13 +188,13 @@ export const services: ContentPage[] = [
   },
   {
     slug: "rough-terrain-crane-rental",
-    title: "Rough-Terrain Crane Rental Williamson County",
+    title: "Rough-Terrain Crane Rental Taylor TX",
     description:
       "Rough-terrain crane rental for unimproved jobsites in Taylor, Hutto, Jarrell, and Williamson County. RT cranes for pick-and-carry and pad work.",
     h1: "Rough-Terrain Crane Rental for Williamson County Jobsites",
     eyebrow: "Services",
     intro:
-      "[Taylor Crane Rentals](/) supplies rough-terrain crane rental for sites that are not ready for a highway truck crane: graded pads, plant yards, and pick-and-carry work on firm ground. RT cranes serve contractors building across the Samsung corridor and rural Williamson County.",
+      "[Taylor Crane Rentals](/) quotes rough-terrain crane rental for sites that are not ready for a highway truck crane: graded pads, plant yards, and pick-and-carry work on firm ground. RT cranes serve contractors building across the Samsung corridor and rural Williamson County.",
     sections: [
       {
         heading: "Where RT cranes earn their keep",
@@ -225,7 +225,7 @@ export const services: ContentPage[] = [
         paragraphs: [
           "RT cranes are generally hauled, not roaded like an all-terrain crane. Mobilization includes the trailer, permits if the configuration needs them, and unload space on or near the pad. Plan a firm unload area.",
           "Once on site, RT setup is typically faster than a crawler assembly. A steel crew can keep the machine working through a shift of repetitive picks. Multi-day RT rental is quoted as a shift schedule with overtime rules stated up front.",
-          "Operated RT rental includes an NCCCO-certified operator. Bare RT rental is only for contractors with their own certified crew and insurance.",
+          "Operated RT rental is fulfilled by a local crane company whose operator is NCCCO-certified. Bare RT rental is only for contractors with their own certified crew and insurance.",
         ],
       },
       {
@@ -337,7 +337,7 @@ export const services: ContentPage[] = [
         paragraphs: [
           "Before a crawler is quoted, confirm assembly space, a haul route for boom and counterweight, mat needs, and the owner’s documentation list. A Taylor or corridor pad that looks large enough for the pick can still be too tight for boom assembly or assist-crane swing. Send a site plan if you have one, plus photos of the gate and the proposed pad.",
           "Crawlers hold chart strength through long picks, which is why they show up on heavy process equipment, tilt-wall, and multi-day steel. That advantage only helps if the ground, the exclusion zone, and the schedule can support assembly. If the pick is a one-time recovery and an all-terrain chart can make it, the AT is usually faster.",
-          "Operated crawler rental includes assembly supervision consistent with OSHA rules, an NCCCO-certified operator, and the inspection steps required before the crane works. Ask for credentials and the lift-plan scope with the quote. Taylor Crane Rentals treats crawler work as a planned mobilization for Williamson County industrial sites, not as a same-morning truck dispatch.",
+          "Operated crawler rental includes assembly supervision consistent with OSHA rules, an NCCCO-certified operator from the fulfilling local crane company, and the inspection steps required before the crane works. Ask for credentials and the lift-plan scope with the quote. See the [commercial lift plan checklist](/guides/commercial-lift-plan-checklist) and [200-ton-plus heavy lift crane rental](/fleet/200-ton-heavy-lift-crane-rental). Taylor Crane Rentals treats crawler work as a planned mobilization for Williamson County industrial sites, not as a same-morning truck dispatch.",
         ],
       },
     ],
@@ -460,7 +460,7 @@ export const services: ContentPage[] = [
   },
   {
     slug: "heavy-rigging-machinery-moving",
-    title: "Heavy Rigging and Machinery Moving Taylor TX",
+    title: "Heavy Rigging Taylor TX",
     description:
       "Heavy rigging and machinery moving in Taylor, TX. Plant equipment, generators, chillers, and industrial skids across the Williamson County fab corridor.",
     h1: "Heavy Rigging and Machinery Moving",
@@ -555,7 +555,7 @@ export const services: ContentPage[] = [
   },
   {
     slug: "hvac-rooftop-unit-lifts",
-    title: "HVAC and Rooftop Unit Crane Lifts Taylor TX",
+    title: "HVAC Crane Lifts Taylor TX",
     description:
       "HVAC and RTU crane lifts in Taylor, Round Rock, Georgetown, and Pflugerville. Crane sizing from unit weight, roof height, and setback.",
     h1: "HVAC and Rooftop Unit (RTU) Lifts",
@@ -646,13 +646,13 @@ export const services: ContentPage[] = [
   },
   {
     slug: "structural-steel-erection",
-    title: "Structural Steel Erection Crane Rental Taylor TX",
+    title: "Steel Erection Crane Rental Taylor TX",
     description:
       "Crane rental for structural steel erection in Taylor, TX and Williamson County. Operated cranes, lift plans, and rigging for commercial steel packages.",
     h1: "Structural Steel Erection Crane Service",
     eyebrow: "Services",
     intro:
-      "[Taylor Crane Rentals](/) supports structural steel erection with a crane that can hold capacity through the sequence, not just the heaviest piece. Steel contractors in Taylor and Williamson County get operated cranes, rigging crews, and lift planning. Roof truss packages are quoted on the [truss setting crane rental](/services/truss-setting-crane-rental) page.",
+      "[Taylor Crane Rentals](/) quotes structural steel erection with a crane that can hold capacity through the sequence, not just the heaviest piece. Steel contractors in Taylor and Williamson County get operated cranes, rigging crews, and lift planning through local crane companies. Roof truss packages are quoted on the [truss setting crane rental](/services/truss-setting-crane-rental) page.",
     sections: [
       {
         heading: "Sequencing the steel package",
@@ -681,7 +681,7 @@ export const services: ContentPage[] = [
       {
         heading: "Crew, rigging, and documentation",
         paragraphs: [
-          "Operated rental puts an NCCCO-certified operator on the crane. Qualified riggers are required for hooking and guiding loads in the fall zone. Many steel contractors supply their own connectors and riggers. If you need our riggers, say so on the quote.",
+          "Operated rental puts an NCCCO-certified operator from the fulfilling local crane company on the crane. Qualified riggers are required for hooking and guiding loads in the fall zone. Many steel contractors supply their own connectors and riggers. If you need riggers added to the quote, say so. Use the [commercial lift plan checklist](/guides/commercial-lift-plan-checklist) before the first pick.",
           "Written lift plans are common on commercial steel, especially for long members, tight sites, and picks near public ways. Owner sites may require credentials and a pre-lift meeting.",
         ],
       },
@@ -704,7 +704,7 @@ export const services: ContentPage[] = [
         paragraphs: [
           "Size the crane for the farthest bay, not the first column. As the structure closes in, the crane often stays outside the footprint and the radius grows. A machine that looked generous on day one can be tight on the last girder. Send drawings and the laydown plan so the sequence is quoted, not guessed.",
           "Unfinished pads in Hutto, Jarrell, and corridor industrial parks often want an RT crane that can live on site. Urban Round Rock steel may need a hydraulic or all-terrain crane with a street or alley plan. Wind on open Jarrell and Georgetown sites can stop picks even when the chart is fine.",
-          "Operated rental puts an NCCCO-certified operator on the crane. The erector still directs the steel unless a lift director is named. Keep the fall zone clear of other trades. Multi-day work is usually quoted as shifts with the crane remaining on a secure pad.",
+          "Operated rental puts an NCCCO-certified operator from the fulfilling local crane company on the crane. The erector still directs the steel unless a lift director is named. Keep the fall zone clear of other trades. Multi-day work is usually quoted as shifts with the crane remaining on a secure pad.",
         ],
       },
     ],
@@ -712,7 +712,7 @@ export const services: ContentPage[] = [
     faqs: [
       {
         q: "Do you provide a crane and operator for the steel erector’s crew?",
-        a: "Yes. Operated rental puts an NCCCO-certified operator on the crane. The erector still directs the steel sequence unless a lift director is assigned in the plan.",
+        a: "Yes. Operated rental puts an NCCCO-certified operator from the fulfilling local crane company on the crane. The erector still directs the steel sequence unless a lift director is assigned in the plan.",
       },
       {
         q: "Should the crane stay on site for multi-day steel?",
@@ -736,7 +736,7 @@ export const services: ContentPage[] = [
   },
   {
     slug: "modular-tilt-wall-panel-erection",
-    title: "Tilt-Wall and Modular Panel Crane Erection Taylor TX",
+    title: "Tilt-Wall Crane Erection Taylor TX",
     description:
       "Crane rental for modular and tilt-wall panel erection in Taylor, TX and Williamson County. Panel weights, radii, and engineered lift plans.",
     h1: "Modular and Tilt-Wall Panel Erection",
@@ -825,7 +825,7 @@ export const services: ContentPage[] = [
   },
   {
     slug: "emergency-crane-service",
-    title: "24/7 Emergency Crane Service Taylor TX",
+    title: "Emergency Crane Service Taylor TX",
     description:
       "24/7 emergency crane service in Taylor, TX and Williamson County. Storm recovery, plant downtime, and after-hours industrial crane dispatch.",
     h1: "24/7 Emergency Crane Service",
@@ -917,11 +917,11 @@ export const services: ContentPage[] = [
     slug: "tree-removal-crane-service",
     title: "Tree Removal Crane Service Taylor TX",
     description:
-      "Crane rental for tree removal in Taylor, Hutto, and Round Rock. Sectional picks over houses, boom truck reach, and storm-damaged tree support for tree crews and property owners.",
+      "Crane rental for tree removal in Taylor, Hutto, and Round Rock. Sectional picks over houses, boom truck reach, and storm-damaged tree support.",
     h1: "Tree Removal Crane Service in Taylor and Williamson County",
     eyebrow: "Services",
     intro:
-      "[Taylor Crane Rentals](/) provides tree removal crane service for tree crews, property owners, and commercial sites that need a controlled pick instead of a drop zone. Climbing and cutting stay with the tree crew. Dispatch sizes a boom truck or hydraulic crane from piece weight, reach over the roof, and the yard the outriggers can occupy.",
+      "[Taylor Crane Rentals](/) dispatches and quotes tree removal crane service for tree crews, property owners, and commercial sites that need a controlled pick instead of a drop zone. Climbing and cutting stay with the tree crew. Dispatch sizes a boom truck or hydraulic crane from piece weight, reach over the roof, and the yard the outriggers can occupy. Rentals are fulfilled by local crane companies whose operators are NCCCO-certified.",
     sections: [
       {
         heading: "Why large or hazardous trees need a crane",
@@ -1041,7 +1041,7 @@ export const services: ContentPage[] = [
     slug: "truss-setting-crane-rental",
     title: "Truss Setting Crane Rental Taylor TX",
     description:
-      "Crane rental for trusses and roof truss lifts for Taylor-area builders. Boom truck and 30- to 50-ton picks, wind limits, and new-pad access in Williamson County.",
+      "Crane rental for trusses and roof truss lifts for Taylor-area builders. Boom truck and 30- to 50-ton picks, wind limits, and new-pad access.",
     h1: "Truss Setting Crane Rental for Taylor-Area Builders",
     eyebrow: "Services",
     intro:
@@ -1107,7 +1107,7 @@ export const services: ContentPage[] = [
         heading: "What changes the price of a truss setting day",
         paragraphs: [
           "Truss crane cost follows crane class, hours, mobilization, and how many resets the sequence needs. Boom truck and 30-ton planning ranges on the [pricing guide](/guides/taylor-tx-crane-rental-pricing) are the usual starting bands. Multi-house days, Sunday windows, mats, and a step-up to 50-ton change the invoice.",
-          "Book with enough lead time for the truss delivery and the crane. Same-week boom truck windows are often possible. Larger hydraulic cranes need more notice when the board is full.",
+          "Book with enough lead time for the truss delivery and the crane. Same-week boom truck windows are often possible. Larger hydraulic cranes need more notice when the board is full. When the truss package rides the truck and then flies to the roof, see [boom truck material delivery](/services/boom-truck-material-delivery).",
         ],
       },
       {
@@ -1270,7 +1270,7 @@ export const services: ContentPage[] = [
   },
   {
     slug: "shipping-container-placement",
-    title: "Shipping Container Crane Placement Taylor TX",
+    title: "Container Crane Placement Taylor TX",
     description:
       "Crane rental for shipping container placement in Taylor, Thrall, and Granger. 20-ft and 40-ft weights, tilt-bed limits, pads, piers, and jobsite sets.",
     h1: "Shipping Container Placement with a Crane",
@@ -1377,9 +1377,9 @@ export const services: ContentPage[] = [
   },
   {
     slug: "boom-truck-material-delivery",
-    title: "Boom Truck Material Delivery Taylor TX",
+    title: "Boom Truck Material Delivery TX",
     description:
-      "Boom truck material delivery in Taylor, TX. Flatbed boom truck crane service for lumber, trusses, steel, precast, generators, and rooftop HVAC curbs across Williamson County.",
+      "Boom truck material delivery in Taylor, TX. Flatbed boom truck crane service for lumber, trusses, steel, generators, and rooftop HVAC curbs.",
     h1: "Boom Truck Material Delivery in Taylor, TX",
     eyebrow: "Services",
     intro:
@@ -1475,7 +1475,7 @@ export const services: ContentPage[] = [
       {
         heading: "How to brief dispatch for a boom truck crane service quote",
         paragraphs: [
-          "Send city, date, piece list, heaviest and longest pieces, set height, and photos of the setup side and drop point. Say whether the load rides our deck or a supplier truck. Note overhead lines, street occupancy, and stop count. Use the [quote form](/quote), call (737) 344-4635, or email drawings to dispatch@taylorcranerentals.com. If the chart says step up, the quote will say so before the truck rolls.",
+          "Send city, date, piece list, heaviest and longest pieces, set height, and photos of the setup side and drop point. Say whether the load rides the boom-truck deck or a supplier truck. Note overhead lines, street occupancy, and stop count. Use the [quote form](/quote), call (737) 344-4635, or email drawings to dispatch@taylorcranerentals.com. If the chart says step up, the quote will say so before the truck rolls.",
         ],
       },
     ],

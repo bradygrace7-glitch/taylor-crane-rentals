@@ -3,7 +3,7 @@ import { ContentArticle } from "@/components/ContentArticle";
 import { JsonLd } from "@/components/JsonLd";
 import { TonnageEstimator } from "@/components/TonnageEstimator";
 import { getGuide, guides } from "@/lib/content/guides";
-import { breadcrumbJsonLd, faqJsonLd, pageMetadata } from "@/lib/seo";
+import { articleJsonLd, breadcrumbJsonLd, faqJsonLd, pageMetadata } from "@/lib/seo";
 
 export function generateStaticParams() {
   return guides.map((item) => ({ slug: item.slug }));
@@ -30,6 +30,16 @@ export default async function GuidePage({ params }: PageProps<"/guides/[slug]">)
           { name: "Guides", path: "/guides" },
           { name: page.h1, path },
         ])}
+      />
+      <JsonLd
+        data={articleJsonLd({
+          headline: page.h1,
+          description: page.description,
+          path,
+          datePublished: page.datePublished ?? "2026-12-21",
+          dateModified: page.dateModified ?? "2027-01-02",
+          authorName: "Travis Hale, Lift Planning & Dispatch Editor",
+        })}
       />
       <JsonLd data={faqJsonLd(page.faqs)} />
       <ContentArticle

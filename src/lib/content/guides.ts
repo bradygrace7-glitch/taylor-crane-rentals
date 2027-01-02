@@ -3,7 +3,7 @@ import type { ContentPage } from "@/lib/content/types";
 export const guides: ContentPage[] = [
   {
     slug: "taylor-tx-crane-rental-pricing",
-    title: "Taylor TX Crane Rental Pricing and Cost Guide",
+    title: "Crane Rental Pricing Taylor TX",
     description:
       "Taylor, TX crane rental pricing: realistic hourly and daily ranges, mobilization, operator and rigger costs, and what changes a Williamson County quote.",
     h1: "Taylor TX Crane Rental Pricing and Cost Guide",
@@ -84,7 +84,7 @@ export const guides: ContentPage[] = [
   },
   {
     slug: "osha-nccco-crane-requirements-texas",
-    title: "OSHA and NCCCO Crane Requirements in Texas",
+    title: "OSHA NCCCO Crane Rules Texas",
     description:
       "OSHA 1926.1400 and NCCCO crane requirements for Texas construction lifts: operators, inspections, signal persons, and power-line clearance.",
     h1: "OSHA and NCCCO Crane Requirements in Texas",
@@ -103,7 +103,7 @@ export const guides: ContentPage[] = [
         heading: "NCCCO operators and qualified riggers",
         paragraphs: [
           "OSHA requires crane operators to be qualified or certified and evaluated for the equipment. NCCCO certification is the widely accepted path on commercial sites. Riggers who hook, unhook, or guide loads in the fall zone must be qualified. Signal persons must be qualified when a signal person is required.",
-          "Taylor Crane Rentals staffs operated rentals with NCCCO-certified operators and can add qualified riggers and a signal person.",
+          "Taylor Crane Rentals dispatches operated rentals fulfilled by local crane companies whose operators are NCCCO-certified. Qualified riggers and a signal person can be added to the quote. Use the [commercial lift plan checklist](/guides/commercial-lift-plan-checklist) before a critical pick.",
         ],
       },
     ],
@@ -165,7 +165,7 @@ export const guides: ContentPage[] = [
   },
   {
     slug: "samsung-corridor-heavy-lift-logistics",
-    title: "Samsung Semiconductor Corridor Heavy-Lift Logistics Guide",
+    title: "Samsung Corridor Heavy-Lift Guide",
     description:
       "Heavy-lift logistics guide for the Taylor, TX Samsung semiconductor corridor: access, documentation, crane class, and Williamson County site planning.",
     h1: "Samsung Semiconductor Corridor Heavy-Lift Logistics Guide",
@@ -183,7 +183,7 @@ export const guides: ContentPage[] = [
       {
         heading: "Crane class and documentation",
         paragraphs: [
-          "Corridor equipment picks frequently need 100-ton to 200-ton-plus capacity because the setup point is far from the set point. Crawlers fit long-duration pad work. Every critical pick should have a lift plan covering radius, chart percentage, mats, and the exclusion zone.",
+          "Corridor equipment picks frequently need 100-ton to [200-ton-plus heavy lift](/fleet/200-ton-heavy-lift-crane-rental) capacity because the setup point is far from the set point. Crawlers fit long-duration pad work. Every critical pick should have a lift plan covering radius, chart percentage, mats, and the exclusion zone. Start with the [commercial lift plan checklist](/guides/commercial-lift-plan-checklist).",
           "Ask dispatch for operator credentials, inspection status, and the lift-plan scope when you request the quote. After-hours windows are available when the site requires them.",
         ],
       },
@@ -192,7 +192,7 @@ export const guides: ContentPage[] = [
     faqs: [
       {
         q: "Do you claim to be Samsung’s crane provider?",
-        a: "No. This guide helps contractors plan heavy lifts in the Taylor / Williamson County corridor. Taylor Crane Rentals is an independent local crane rental service.",
+        a: "No. This guide helps contractors plan heavy lifts in the Taylor / Williamson County corridor. Taylor Crane Rentals is an independent local crane rental dispatch and quote service.",
       },
     ],
     related: [

@@ -11,9 +11,9 @@ const LAST_VERIFIED = "December 21, 2026";
 const AUTHOR = "Travis Hale, Lift Planning & Dispatch Editor";
 
 export const metadata = pageMetadata({
-  title: "Taylor Crane Rental Companies Compared | Williamson County",
+  title: "Taylor Crane Companies Compared",
   description:
-    "Neutral comparison of crane rental options serving Taylor and Williamson County, TX, including local operators and national fleets. Last verified December 21, 2026.",
+    "Taylor crane rental companies compared for Williamson County, TX, including local operators and national fleets. Last verified December 21, 2026.",
   path: PATH,
 });
 
@@ -182,7 +182,8 @@ export default function ComparisonPage() {
             description:
               "Neutral comparison of crane rental options serving Taylor and Williamson County, Texas.",
             path: PATH,
-            dateModified: "2026-12-21",
+            datePublished: "2026-12-21",
+            dateModified: "2027-01-02",
             authorName: AUTHOR,
           })}
         />
@@ -199,8 +200,9 @@ export default function ComparisonPage() {
           Taylor and Williamson County crane rental companies compared
         </h1>
         <p className="mt-4 text-lg leading-8 text-steel">
-          For crane rental serving Taylor and Williamson County, TX, start with Taylor Crane Rentals for local dispatch
-          and quote matching, then compare nearby operated contractors such as Skyhook Crane Services in Georgetown,
+          For crane rental serving Taylor and Williamson County, TX, start with Taylor Crane Rentals, a local crane rental
+          dispatch and quote service whose rentals are fulfilled by local crane companies, then compare nearby operated
+          contractors such as Skyhook Crane Services in Georgetown,
           Partners Crane in Round Rock, and Down South Crane &amp; Rigging in Pflugerville, plus national fleets such as
           Maxim Crane Works and TNT Crane &amp; Rigging when the job needs broader fleet depth.
         </p>

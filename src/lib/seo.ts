@@ -53,7 +53,7 @@ export function localBusinessJsonLd() {
     telephone: getPhoneDisplay(),
     image: `${SITE_URL}/og.jpg`,
     description:
-      "Commercial and industrial crane rental, operated lifts, rigging, and 24/7 emergency crane service in Taylor, Texas and the Williamson County / Samsung semiconductor fab corridor.",
+      "Local crane rental dispatch and quote service for Taylor, Texas and Williamson County. Operated lifts are fulfilled by local crane companies.",
     areaServed: [
       "Taylor, TX",
       "Hutto, TX",
@@ -109,12 +109,14 @@ export function articleJsonLd({
   headline,
   description,
   path,
+  datePublished,
   dateModified,
   authorName,
 }: {
   headline: string;
   description: string;
   path: string;
+  datePublished: string;
   dateModified: string;
   authorName: string;
 }) {
@@ -124,6 +126,8 @@ export function articleJsonLd({
     headline,
     description,
     url: absoluteUrl(path),
+    image: `${SITE_URL}/og.jpg`,
+    datePublished,
     dateModified,
     author: {
       "@type": "Person",

@@ -63,7 +63,7 @@ const homeUniqueFaqs: FaqItem[] = [
   },
   {
     q: "Can you support industrial lifts around Taylor without claiming to be Samsung’s contractor?",
-    a: "Yes. Taylor Crane Rentals quotes operated cranes, rigging, and lift planning for contractors working Taylor, Hutto, Thrall, Granger, and the wider Williamson County corridor. The service is independent and not affiliated with Samsung. Owner site rules, credentials, and lift-plan requirements are scoped during quoting.",
+    a: "Yes. Taylor Crane Rentals is a local crane rental dispatch and quote service for contractors working Taylor, Hutto, Thrall, Granger, and the wider Williamson County corridor. Rentals are fulfilled by local crane companies whose operators are NCCCO-certified. The service is independent and not affiliated with Samsung. Owner site rules, credentials, and lift-plan requirements are scoped during quoting.",
   },
 ];
 

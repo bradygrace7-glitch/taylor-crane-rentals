@@ -7,7 +7,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: "Do you rent cranes with an operator, or bare crane only?",
-    a: "Most commercial and industrial customers book an operated and maintained rental: crane, NCCCO-certified operator, and standard rigging for the pick. Bare crane rental is available for qualified contractors who supply their own certified operator, rigger, insurance, and lift plan. Bare rental is usually a daily, weekly, or monthly equipment rate rather than an hourly operated rate.",
+    a: "Most commercial and industrial customers book an operated rental: crane, NCCCO-certified operator from the fulfilling local crane company, and standard rigging for the pick. Bare crane rental is available for qualified contractors who supply their own certified operator, rigger, insurance, and lift plan. Bare rental is usually a daily, weekly, or monthly equipment rate rather than an hourly operated rate.",
   },
   {
     q: "What information do you need for a free lift quote?",
@@ -22,12 +22,12 @@ export const faqs: FaqItem[] = [
     a: "Tonnage is not chosen from load weight alone. Radius, boom length, jib, outrigger setup, and ground bearing decide capacity. A 12,000 lb HVAC unit at a 70-foot radius can need a larger crane than a 20,000 lb pick at 25 feet. Use the tonnage and reach selector as a planning tool, then confirm with a lift plan and the crane load chart.",
   },
   {
-    q: "Are your operators NCCCO certified?",
-    a: "Yes. Operated rentals are staffed with NCCCO-certified crane operators. Signal persons and riggers used on the lift are qualified for the work. Ask for operator credentials and the crane’s annual inspection documentation with your quote package.",
+    q: "Are the operators on quoted rentals NCCCO certified?",
+    a: "Yes. Operated rentals are fulfilled by local crane companies whose operators are NCCCO-certified. Signal persons and riggers used on the lift are qualified for the work. Ask for operator credentials and the crane’s annual inspection documentation with your quote package.",
   },
   {
     q: "Do crane lifts in Texas have to follow OSHA 1926.1400?",
-    a: "Yes. Construction crane work in Texas follows OSHA 29 CFR 1926 Subpart CC, including 1926.1400 and related sections covering assembly, inspections, power-line clearance, qualified operators, signal persons, and critical lifts. General industry sites may also involve 1910 rules. We plan operated lifts to those requirements.",
+    a: "Yes. Construction crane work in Texas follows OSHA 29 CFR 1926 Subpart CC, including 1926.1400 and related sections covering assembly, inspections, power-line clearance, qualified operators, signal persons, and critical lifts. General industry sites may also involve 1910 rules. Quoted operated lifts are planned to those requirements.",
   },
   {
     q: "When is an engineered lift plan required?",
@@ -79,7 +79,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: "What insurance and documents should a GC ask for?",
-    a: "Ask for a certificate of insurance, operator certification, crane annual inspection, and the lift plan for critical picks. Owners on industrial and fab-corridor sites often also require site-specific safety orientation, lift director assignment, and exclusion-zone plans. We can include the standard package with the quote.",
+    a: "Ask for a certificate of insurance, operator certification, crane annual inspection, and the lift plan for critical picks. Owners on industrial and fab-corridor sites often also require site-specific safety orientation, lift director assignment, and exclusion-zone plans. Dispatch can request the standard package from the fulfilling crane company with the quote.",
   },
   {
     q: "Do you serve Thrall, Granger, and Jarrell as well as Taylor?",

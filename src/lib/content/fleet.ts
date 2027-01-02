@@ -96,7 +96,7 @@ export const fleet: ContentPage[] = [
   },
   {
     slug: "100-ton-crane-rental",
-    title: "100-Ton Crane Rental Williamson County",
+    title: "100-Ton Crane Rental Taylor TX",
     description:
       "100-ton crane rental for Taylor, Round Rock, and the Samsung fab corridor. All-terrain and hydraulic capacity, 100 ton crane rental cost, and lift planning.",
     h1: "100-Ton Crane Rental for Williamson County",
@@ -167,7 +167,7 @@ export const fleet: ContentPage[] = [
       {
         heading: "Tilt-wall, long steel, and corridor equipment on a 150-ton chart",
         paragraphs: [
-          "Panel picks and far-bay steel often land in this class once radius and height are known. Corridor equipment sets can do the same when the crane stays outside an exclusion fence. See [tilt-wall panel erection](/services/modular-tilt-wall-panel-erection) and the [lift plan checklist](/guides/commercial-lift-plan-checklist).",
+          "Panel picks and far-bay steel often land in this class once radius and height are known. Corridor equipment sets can do the same when the crane stays outside an exclusion fence. See [tilt-wall panel erection](/services/modular-tilt-wall-panel-erection), the [lift plan checklist](/guides/commercial-lift-plan-checklist), and [200-ton-plus heavy lift crane rental](/fleet/200-ton-heavy-lift-crane-rental).",
         ],
       },
     ],
@@ -194,7 +194,7 @@ export const fleet: ContentPage[] = [
   },
   {
     slug: "200-ton-heavy-lift-crane-rental",
-    title: "200-Ton+ Heavy Lift Crane Rental Taylor TX",
+    title: "200-Ton Crane Rental Taylor TX",
     description:
       "200-ton and heavier crane rental for Taylor, TX industrial and Samsung fab corridor lifts. Crawler and all-terrain heavy-lift planning.",
     h1: "200-Ton+ Heavy Lift Crane Rental",
@@ -245,7 +245,7 @@ export const fleet: ContentPage[] = [
     h1: "Operated vs. Bare Crane Rental",
     eyebrow: "Fleet",
     intro:
-      "[Taylor Crane Rentals](/) quotes operated crane rental as the crane plus a certified operator. Bare crane rental is equipment only. The right choice depends on whether your company already employs NCCCO operators, carries the insurance, and runs its own lift plans.",
+      "[Taylor Crane Rentals](/) is a local crane rental dispatch and quote service. Operated crane rental is quoted as the crane plus a certified operator from a local crane company. Bare crane rental is equipment only. The right choice depends on whether your company already employs NCCCO operators, carries the insurance, and runs its own lift plans.",
     sections: [
       {
         heading: "What an operated rental includes on a Taylor job",
@@ -269,7 +269,7 @@ export const fleet: ContentPage[] = [
       },
       {
         q: "Who supplies the operator on an operated rental?",
-        a: "The rental package includes an NCCCO-certified operator. The customer still provides load data, site access, and any GC lift-director rules.",
+        a: "The fulfilling local crane company supplies an NCCCO-certified operator with the operated rental package. The customer still provides load data, site access, and any GC lift-director rules.",
       },
       {
         q: "Can a first-time commercial customer book bare rental?",

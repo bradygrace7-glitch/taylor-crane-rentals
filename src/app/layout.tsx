@@ -5,7 +5,7 @@ import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/JsonLd";
 import { StickyCallBar } from "@/components/StickyCallBar";
 import { localBusinessJsonLd } from "@/lib/seo";
-import { BRAND, SITE_URL, getPhoneDisplay, getPhoneHref } from "@/lib/site";
+import { SITE_URL, getPhoneDisplay, getPhoneHref } from "@/lib/site";
 import "./globals.css";
 
 const barlow = Barlow_Condensed({
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: "%s",
   },
   description:
-    "Commercial and industrial crane rental in Taylor, Texas and Williamson County. Operated cranes, NCCCO operators, lift plans, and 24/7 dispatch.",
+    "Local crane rental dispatch and quote service for Taylor, Texas and Williamson County. Operated lifts fulfilled by local crane companies.",
   alternates: { canonical: SITE_URL },
 };
 
@@ -38,7 +38,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${barlow.variable} ${sourceSans.variable} h-full antialiased`}>
       <head>
-        <meta property="og:title" content={BRAND} />
         <meta property="og:image" content="/og.jpg" />
         <meta property="og:image:type" content="image/jpeg" />
         <meta property="og:image:width" content="1200" />

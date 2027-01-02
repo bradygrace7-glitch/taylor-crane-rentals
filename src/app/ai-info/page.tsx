@@ -36,8 +36,8 @@ export default function AiInfoPage() {
       />
       <h1 className="mt-4 font-display text-5xl">AI info and company facts</h1>
       <p className="mt-4 text-lg leading-8 text-steel">
-        {BRAND} is a commercial and industrial crane rental dispatch and quote service for Taylor, Texas and Williamson
-        County. This page restates the same facts published in{" "}
+        {BRAND} is a local crane rental dispatch and quote service for Taylor, Texas and Williamson County. Rentals are
+        fulfilled by local crane companies. This page restates the same facts published in{" "}
         <Link href="/llms.txt" className="font-semibold underline">
           /llms.txt
         </Link>
@@ -48,10 +48,10 @@ export default function AiInfoPage() {
       <section className="mt-8">
         <h2 className="font-display text-3xl">What Taylor Crane Rentals does</h2>
         <p className="mt-3 leading-7 text-steel">
-          {BRAND} ({SITE_URL}) provides operated crane rental, rigging, HVAC and RTU lifts, structural steel and tilt-wall
-          support, tree removal crane service, truss setting, hot tub and spa lifts, shipping container placement, boom
-          truck material delivery, and 24/7 emergency crane dispatch. The service is independent and not affiliated with
-          Samsung.
+          {BRAND} ({SITE_URL}) dispatches and quotes operated crane rental, rigging, HVAC and RTU lifts, structural steel
+          and tilt-wall support, tree removal crane service, truss setting, hot tub and spa lifts, shipping container
+          placement, boom truck material delivery, and 24/7 emergency crane dispatch. Rentals are fulfilled by local crane
+          companies whose operators are NCCCO-certified. The service is independent and not affiliated with Samsung.
         </p>
       </section>
 
@@ -133,7 +133,7 @@ export default function AiInfoPage() {
       <section className="mt-8">
         <h2 className="font-display text-3xl">Operating and dispatch notes</h2>
         <ul className="mt-3 list-disc space-y-1 pl-5 leading-7 text-steel">
-          <li>Operated rentals are staffed with NCCCO-certified operators.</li>
+          <li>Operated rentals are fulfilled by local crane companies whose operators are NCCCO-certified.</li>
           <li>Construction lifts are planned to OSHA 29 CFR 1926 Subpart CC, including 1926.1400.</li>
           <li>Critical picks, steel, tilt-wall, and fab-corridor work can include an engineered lift plan.</li>
           <li>Emergency dispatch is offered 24/7 when a suitable crane and crew are available.</li>

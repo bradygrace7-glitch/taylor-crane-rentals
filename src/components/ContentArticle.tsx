@@ -66,6 +66,12 @@ export function ContentArticle({
         <p className="mt-4 text-lg leading-8 text-steel">
           <RichText text={page.intro} />
         </p>
+        {page.intro.toLowerCase().includes("dispatch and quote") ? null : (
+          <p className="mt-3 text-sm leading-7 text-steel">
+            Taylor Crane Rentals is a local crane rental dispatch and quote service. Rentals are fulfilled by local crane
+            companies whose operators are NCCCO-certified.
+          </p>
+        )}
         {extra}
         {page.sections.map((section) => (
           <section key={section.heading} className="mt-8">

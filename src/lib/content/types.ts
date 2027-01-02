@@ -24,4 +24,6 @@ export type ContentPage = {
   faqs: FaqItem[];
   faqHeading?: string;
   related: { href: string; label: string }[];
+  datePublished?: string;
+  dateModified?: string;
 };

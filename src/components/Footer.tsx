@@ -10,7 +10,7 @@ export function Footer({ phoneDisplay, phoneHref }: { phoneDisplay: string; phon
         <div>
           <p className="font-display text-2xl text-amber">{BRAND}</p>
           <p className="mt-2 text-sm leading-6 text-sand/80">
-            Commercial and industrial crane rental for Taylor, Texas and the Williamson County / Samsung fab corridor.
+            Local crane rental dispatch and quote service for Taylor, Texas and the Williamson County / Samsung fab corridor.
           </p>
           <a href={phoneHref} className="mt-3 inline-block font-semibold text-amber">
             {phoneDisplay}
@@ -54,7 +54,7 @@ export function Footer({ phoneDisplay, phoneHref }: { phoneDisplay: string; phon
         </div>
       </div>
       <div className="border-t border-white/10 px-4 py-4 text-center text-xs text-sand/60">
-        © 2026 {BRAND}. Planning ranges are estimates, not bids. Independent local crane rental service.
+        © 2026 {BRAND}. Planning ranges are estimates, not bids. Independent local crane rental dispatch and quote service.
       </div>
     </footer>
   );

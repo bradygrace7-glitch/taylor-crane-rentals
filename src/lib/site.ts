@@ -29,11 +29,11 @@ export const SERVICE_CITIES = [
 export const TRUST_SIGNALS = [
   {
     title: "NCCCO-certified operators",
-    body: "Operated rentals are staffed with NCCCO-certified crane operators who know Texas commercial and industrial jobsites.",
+    body: "Operated rentals are fulfilled by local crane companies whose operators are NCCCO-certified for Texas commercial and industrial jobsites.",
   },
   {
-    title: "OSHA 1926.1400 compliant",
-    body: "Lifts are planned and executed to OSHA crane and derrick rules, including assembly, inspections, and qualified signal persons.",
+    title: "OSHA 1926.1400 planning",
+    body: "Quoted lifts are planned to OSHA crane and derrick rules, including assembly, inspections, and qualified signal persons.",
   },
   {
     title: "Engineered lift plans",
@@ -41,7 +41,7 @@ export const TRUST_SIGNALS = [
   },
   {
     title: "24/7 dispatch",
-    body: "Emergency crane service and after-hours industrial calls are dispatched around the clock across Williamson County.",
+    body: "Emergency crane requests and after-hours industrial calls are dispatched around the clock across Williamson County.",
   },
 ] as const;
 

@@ -22,7 +22,7 @@ export default function GuidesPage() {
       />
       <IndexGrid
         title="Buyer guides"
-        intro="Practical guides for pricing, crane selection, OSHA and NCCCO requirements, lift plans, and fab-corridor logistics."
+        intro="Practical guides for pricing, crane selection, OSHA and NCCCO requirements, lift plans, and fab-corridor logistics from a local crane rental dispatch and quote service."
         crumbs={[
           { name: "Home", path: "/" },
           { name: "Guides", path: "/guides" },
